@@ -1,0 +1,188 @@
+{"claim_id": "3", "prompt_hash": "ca264022b18d7ff2657a05b35c6e16bd", "output": "SUPPORT\nDocument [2](Title: The Impact of R", "mapping": {"1": "14717500:6-8"}}
+{"claim_id": "5", "prompt_hash": "b168b1c7e8cce524a162f38dc9725a5f", "output": "SUPPORT\nDocument [2](Title: Bovine spong", "mapping": {"1": "13734012:1-5"}}
+{"claim_id": "42", "prompt_hash": "970edf37d1873c7592921c9491cf247c", "output": "SUPPORT\n\nPlease provide the claim you want me to test and", "mapping": {"1": "18174210:8-11"}}
+{"claim_id": "48", "prompt_hash": "87e9cd28d776c28aad1d73f8a47efa25", "output": "SUPPORT\nDocument [2](Title: Bovine spong", "mapping": {"1": "13734012:1-5"}}
+{"claim_id": "49", "prompt_hash": "31f17f3217c39c474829d5125abfe075", "output": "SUPPORT\nDocument [2](Title: The Role of R", "mapping": {"1": "5953485:0-3"}}
+{"claim_id": "50", "prompt_hash": "bcc9af955c89ce235e735e390c18c331", "output": "SUPPORT\nDocument [2](Title: The role of p6", "mapping": {"1": "12580014:0-2"}}
+{"claim_id": "51", "prompt_hash": "3cfea44fda0d8103cd9216fa93793035", "output": "SUPPORT", "mapping": {"1": "45638119:1-5"}}
+{"claim_id": "53", "prompt_hash": "f9e44e12a6d3ee902011c558960d3de6", "output": "SUPPORT", "mapping": {"1": "45638119:1-5"}}
+{"claim_id": "54", "prompt_hash": "599607e1ef943421aa01284619e1923c", "output": "SUPPORT", "mapping": {"1": "49556906:5-8"}}
+{"claim_id": "56", "prompt_hash": "563507485c05eafebf5785e26e6185c8", "output": "SUPPORT", "mapping": {"1": "4709641:0-3"}}
+{"claim_id": "57", "prompt_hash": "c37ad469c26ae023bbd59207f2dff070", "output": "SUPPORT", "mapping": {"1": "4709641:0-3"}}
+{"claim_id": "70", "prompt_hash": "52c8e610d04b70274ff31a7b8427d84b", "output": "SUPPORT\nDocument [2](Title: The role of PPM", "mapping": {"1": "4414547:4-7"}}
+{"claim_id": "100", "prompt_hash": "36349f46717b5d57049a183d7b13cf64", "output": "SUPPORT", "mapping": {"1": "4381486:3-6"}}
+{"claim_id": "113", "prompt_hash": "3aa379c6a93e8e3b68b346d70a0de7a9", "output": "SUPPORT", "mapping": {"1": "6157837:5-8"}}
+{"claim_id": "115", "prompt_hash": "f6b678cb16aef16ec520cd19cbdcedea", "output": "SUPPORT", "mapping": {"1": "33872649:3-7"}}
+{"claim_id": "118", "prompt_hash": "04faf320d94c649f47cde86bd0398ba6", "output": "SUPPORT\nDocument [2](Title: The impact of probiot", "mapping": {"1": "6372244:0-3"}}
+{"claim_id": "124", "prompt_hash": "5aeee2514b6d755bf876dc1e3944e1fc", "output": "SUPPORT", "mapping": {"1": "4883040:9-13"}}
+{"claim_id": "129", "prompt_hash": "20bddfbbea8af4ea9b6c646f6671e562", "output": "SUPPORT\nDocument [2](Title: The Effects of Open", "mapping": {"1": "27768226:9-12"}}
+{"claim_id": "130", "prompt_hash": "d2c095f366103f660567b8938cf6f08c", "output": "SUPPORT\nDocument [2](Title: The Effects of Open", "mapping": {"1": "27768226:9-12"}}
+{"claim_id": "133", "prompt_hash": "8a16b19683a378edcf7c974ae0d0f6fb", "output": "SUPPORT\nDocument [2](Title: Invadopodial", "mapping": {"1": "16280642:0-5"}}
+{"claim_id": "137", "prompt_hash": "4c5cc2bb83b26ba17c55515154e8ed2c", "output": "CONTRADICT", "mapping": {"1": "26016929:5-10"}}
+{"claim_id": "141", "prompt_hash": "ed629ba01edc7b5a9a7cda8b105ccbf7", "output": "SUPPORT\nDocument [2](Title: The Role of Att", "mapping": {"1": "14437255:0-3"}}
+{"claim_id": "142", "prompt_hash": "5022770cc9cae950028377afc96f7657", "output": "SUPPORT", "mapping": {"1": "10582939:11-13"}}
+{"claim_id": "143", "prompt_hash": "aa405cccf28d534512d408078b9aafe7", "output": "SUPPORT", "mapping": {"1": "10582939:11-13"}}
+{"claim_id": "146", "prompt_hash": "79fe6fe7199a0dcfa163cc80ce36e6d6", "output": "SUPPORT\nDocument [2](Title: Mesenchymal", "mapping": {"1": "10582939:6-9"}}
+{"claim_id": "148", "prompt_hash": "fa6efc46a7315e8c7426d238ad606663", "output": "SUPPORT\nDocument [2](Title: The role of autoph", "mapping": {"1": "1084345:0-3"}}
+{"claim_id": "163", "prompt_hash": "37e511621806f5a65d8be69a19e3c3d3", "output": "SUPPORT", "mapping": {"1": "18872233:8-13"}}
+{"claim_id": "171", "prompt_hash": "05c61c245d37a0fb385c97fe3f10c002", "output": "SUPPORT", "mapping": {"1": "12670680:2-5"}}
+{"claim_id": "179", "prompt_hash": "3289fb0ef0e1f3c0068a0089216b4915", "output": "SUPPORT\nDocument [2](Title: Hormonal influences", "mapping": {"1": "27123743:0-5"}}
+{"claim_id": "180", "prompt_hash": "c45b40da404904ae215aa5e47802ae6c", "output": "SUPPORT", "mapping": {"1": "16966326:1-6"}}
+{"claim_id": "183", "prompt_hash": "f02ac7316e99df702f6707f99fb5bd00", "output": "SUPPORT", "mapping": {"1": "12827098:1-5"}}
+{"claim_id": "185", "prompt_hash": "bca9edc1ba92d26c4f22183144f834a5", "output": "SUPPORT\nDocument [2](Title: Genome-wide association", "mapping": {"1": "18340282:4-7"}}
+{"claim_id": "208", "prompt_hash": "306bf930772460f1fa8e333bebdb32c2", "output": "CONTRADICT.", "mapping": {"1": "13519661:4-8"}}
+{"claim_id": "212", "prompt_hash": "78d80dee2fc5502909c196299e01566a", "output": "SUPPORT\nDocument [2](Title: Epigenetic changes during", "mapping": {"1": "22038539:4-9"}}
+{"claim_id": "216", "prompt_hash": "bcbbde3a064694a0c99e31d4c69d9379", "output": "SUPPORT", "mapping": {"1": "21366394:2-5"}}
+{"claim_id": "217", "prompt_hash": "0b3434f2468d724b1f33c1bdf283875a", "output": "SUPPORT", "mapping": {"1": "21366394:2-5"}}
+{"claim_id": "218", "prompt_hash": "ea00df9ece17a85e50a78261776c7575", "output": "SUPPORT", "mapping": {"1": "21366394:3-7"}}
+{"claim_id": "219", "prompt_hash": "ed62a9ecbf4d19427ff4a1b55131542a", "output": "SUPPORT", "mapping": {"1": "21366394:0-4"}}
+{"claim_id": "230", "prompt_hash": "0e2ea42f05d8e9b8bc83d7544e94b6f7", "output": "SUPPORT\nDocument [2](Title: The Effect of Alco", "mapping": {"1": "3067015:1-5"}}
+{"claim_id": "233", "prompt_hash": "35db48cc7ddd7a011225b7c15cfb064d", "output": "SUPPORT\nDocument [2](Title: Sexual conflict over egg", "mapping": {"1": "4388470:4-8"}}
+{"claim_id": "236", "prompt_hash": "09ad5aa44cbbf0d7b82cbf0d45566ef4", "output": "SUPPORT\nDocument [2](Title: Sexual conflict over egg", "mapping": {"1": "4388470:4-8"}}
+{"claim_id": "239", "prompt_hash": "6dec4e43aaa27e5126df8ef499c1b260", "output": "SUPPORT", "mapping": {"1": "14079881:9-12"}}
+{"claim_id": "248", "prompt_hash": "902e7f232ad9f98699ee64bb6fd3d112", "output": "SUPPORT\nDocument [2](Title: The Role of Th", "mapping": {"1": "1568684:1-5"}}
+{"claim_id": "249", "prompt_hash": "a9188f6f52cc14dc5881835d9d251517", "output": "SUPPORT\nDocument [2](Title: The Role of Th", "mapping": {"1": "1568684:1-5"}}
+{"claim_id": "261", "prompt_hash": "ff836f583ccb2ee69e04b063199cef22", "output": "SUPPORT", "mapping": {"1": "10697096:9-13"}}
+{"claim_id": "274", "prompt_hash": "bbd871a6719a28eed23fc1cb54a0d3a3", "output": "CONTRADICT.", "mapping": {"1": "11614737:11-16"}}
+{"claim_id": "275", "prompt_hash": "1e3429264adebec2cdd5644bafca3a50", "output": "SUPPORT\nDocument [2](Title: The Role of P", "mapping": {"1": "4961038:6-9"}}
+{"claim_id": "279", "prompt_hash": "ccd7a4c434e0e403d5556c534b05839c", "output": "SUPPORT", "mapping": {"1": "14376683:1-5"}}
+{"claim_id": "295", "prompt_hash": "bdb2eb503b21d746d41f76bb31fe97e6", "output": "SUPPORT\nDocument [2](Title: The Role of T", "mapping": {"1": "20310709:3-7"}}
+{"claim_id": "298", "prompt_hash": "1eeb23f91b59478f233de59cd5168ea5", "output": "SUPPORT\nDocument [2](Title: The role of p5", "mapping": {"1": "39381118:0-4"}}
+{"claim_id": "314", "prompt_hash": "0f5bf8a5e833ce0e60dc1658fa3bcc9f", "output": "SUPPORT\nDocument [2](Title: The role of APOB", "mapping": {"1": "4347374:2-6"}}
+{"claim_id": "327", "prompt_hash": "35ae8968e5c41f908aa80f43d2cbdcc2", "output": "SUPPORT\nDocument [2](Title: The Role of T", "mapping": {"1": "17997584:0-4"}}
+{"claim_id": "338", "prompt_hash": "9fe6bbb74a19405241040ac0cd6a60d0", "output": "SUPPORT", "mapping": {"1": "23349986:8-14"}}
+{"claim_id": "343", "prompt_hash": "0d3871a79b1fb38173af00d798fa6ec5", "output": "SUPPORT\nDocument [2](Title: Association between glycem", "mapping": {"1": "5884524:3-7"}}
+{"claim_id": "380", "prompt_hash": "acaa8e1887881688c9597bc9b201dda6", "output": "SUPPORT\nDocument [2](Title: The role of the micro", "mapping": {"1": "19005293:0-3"}}
+{"claim_id": "385", "prompt_hash": "1b01e783da589208745ffe1f67126bc6", "output": "SUPPORT\nDocument [2](Title: The Role of Micro", "mapping": {"1": "9955779:2-6"}}
+{"claim_id": "386", "prompt_hash": "b902b37029df51b5cc9db26e21e5eecc", "output": "CONTRADICT\nDocument [2](Title: Impact of", "mapping": {"1": "16495649:7-12"}}
+{"claim_id": "399", "prompt_hash": "9ebebb18bda91b02e28fcfdb955cb95d", "output": "SUPPORT", "mapping": {"1": "791050:8-13"}}
+{"claim_id": "415", "prompt_hash": "81081bb688665c827bb2db4e203f84e5", "output": "SUPPORT\nDocument [2](Title: Association between midlife v", "mapping": {"1": "6309659:10-13"}}
+{"claim_id": "431", "prompt_hash": "56b706a9ece7d3767a389d59cb0c7cce", "output": "SUPPORT\nDocument [2](Title: The role of Nrf", "mapping": {"1": "28937856:3-6"}}
+{"claim_id": "436", "prompt_hash": "c1972e13063c46384bb01123d5f731bb", "output": "SUPPORT\nDocument [2](Title: The role of histone", "mapping": {"1": "14637235:0-3"}}
+{"claim_id": "443", "prompt_hash": "3ff1f0f83f71e62ac82c9a232794aecd", "output": "SUPPORT", "mapping": {"1": "10165258:3-7"}}
+{"claim_id": "452", "prompt_hash": "629e5d50b478aaf772d6a615455f020c", "output": "SUPPORT\nDocument [2](Title: The Role of No", "mapping": {"1": "464511:0-4"}}
+{"claim_id": "475", "prompt_hash": "13a8fcf1243e24a81bd330ebcd1583d3", "output": "SUPPORT\nDocument [2](Title: The Role of G", "mapping": {"1": "18678095:0-5"}}
+{"claim_id": "501", "prompt_hash": "b03f0e87721aef1a5324e6354dff9e8a", "output": "CONTRADICT\nDocument [2](Title: Cognitive", "mapping": {"1": "17930286:9-14"}}
+{"claim_id": "513", "prompt_hash": "fae1fc48ea2027256ae51f8c2855be0e", "output": "SUPPORT", "mapping": {"1": "13230773:9-12"}}
+{"claim_id": "516", "prompt_hash": "60065184b94990d3debd5d5596d6308f", "output": "SUPPORT", "mapping": {"1": "29564505:13-15"}}
+{"claim_id": "521", "prompt_hash": "de3ed8eb51bd6a5be4b34267eb691703", "output": "CONTRADICT\nDocument [2](Title: Clinical", "mapping": {"1": "34873974:12-15"}}
+{"claim_id": "525", "prompt_hash": "1f9211bf85a99658a8cd018436336b32", "output": "SUPPORT\nDocument [2](Title: The Role of Ch", "mapping": {"1": "13639330:1-3"}}
+{"claim_id": "528", "prompt_hash": "cafc5d9fc59150cc2a794c1606a9ef18", "output": "SUPPORT\nDocument [2](Title: The role of molecular", "mapping": {"1": "5476778:4-12"}}
+{"claim_id": "532", "prompt_hash": "9e0d7e1a128de1c01577af904f236012", "output": "CONTRADICT\nDocument [2](Title: The role of", "mapping": {"1": "12991445:10-13"}}
+{"claim_id": "533", "prompt_hash": "8814bfa708346b8c34b68f15e9c17eea", "output": "CONTRADICT\nDocument [2](Title: The effects of", "mapping": {"1": "12991445:10-13"}}
+{"claim_id": "536", "prompt_hash": "81afb5bbf4cfaa61e0b36d68032630e4", "output": "SUPPORT\nDocument [2](Title: THE EFFECTS", "mapping": {"1": "16056514:3-6"}}
+{"claim_id": "539", "prompt_hash": "926a3243e2d43dc3a6c827caf65f3150", "output": "CONTRADICT.", "mapping": {"1": "13282296:9-12"}}
+{"claim_id": "540", "prompt_hash": "e53d70d80d825213e57ae887d14bd97f", "output": "SUPPORT\n\nDocument [2](Title: The Role of", "mapping": {"1": "11886686:2-6"}}
+{"claim_id": "549", "prompt_hash": "37498988d841a00ca3632ba95512f5a5", "output": "SUPPORT", "mapping": {"1": "9433958:1-4"}}
+{"claim_id": "569", "prompt_hash": "4bbc5c667be0524b045fdac94fffd1a2", "output": "SUPPORT\nDocument [2](Title: The role of T-", "mapping": {"1": "23460562:2-5"}}
+{"claim_id": "578", "prompt_hash": "88c15706113eb5f03162604838254dfb", "output": "SUPPORT", "mapping": {"1": "8764879:5-9"}}
+{"claim_id": "589", "prompt_hash": "07fdcb09d8a1b640f011cee3a49c6c22", "output": "SUPPORT", "mapping": {"1": "10984005:10-13"}}
+{"claim_id": "593", "prompt_hash": "863e4734507acddab003062cc7bb567c", "output": "CONTRADICT.", "mapping": {"1": "19675911:3-6"}}
+{"claim_id": "597", "prompt_hash": "5ec3255fc078ba078b49a417080f51a1", "output": "SUPPORT\nDocument [2](Title: Cervical cancer screen", "mapping": {"1": "25742130:2-8"}}
+{"claim_id": "598", "prompt_hash": "91fc10405636761fd7d63d520bdc6ef5", "output": "SUPPORT", "mapping": {"1": "25742130:5-10"}}
+{"claim_id": "613", "prompt_hash": "0e8f0e7bb17509a68df7d15aeb480385", "output": "SUPPORT", "mapping": {"1": "9638032:2-5"}}
+{"claim_id": "619", "prompt_hash": "593348810269dcfce039b4778a5bcbed", "output": "SUPPORT\nDocument [2](Title: Tumor microenvironment", "mapping": {"1": "20888849:1-4"}}
+{"claim_id": "636", "prompt_hash": "cab07fda509df560dae5f54f5a16b6d9", "output": "SUPPORT\nDocument [2](Title: Phosphoinosit", "mapping": {"1": "24294572:0-5"}}
+{"claim_id": "641", "prompt_hash": "a1fca7b557a163daea14719ed1e38a81", "output": "SUPPORT\nDocument [2](Title: The effects of caff", "mapping": {"1": "5912283:7-11"}}
+{"claim_id": "674", "prompt_hash": "e4c5ac0a3003121a09b6b7a7e206da05", "output": "SUPPORT\nDocument [2](Title: The effects of diet", "mapping": {"1": "2095573:0-4"}}
+{"claim_id": "692", "prompt_hash": "4f2590c28755f56481a211aa6915b363", "output": "SUPPORT", "mapping": {"1": "24088502:8-11"}}
+{"claim_id": "693", "prompt_hash": "ccb04d9adfc2bb036fe1e89fd1c5148e", "output": "SUPPORT", "mapping": {"1": "24088502:8-11"}}
+{"claim_id": "718", "prompt_hash": "e76b752a2bb5175bd1c6f238dd10672e", "output": "SUPPORT\n\nPlease provide the claim you want me to test and", "mapping": {"1": "17587795:0-5"}}
+{"claim_id": "721", "prompt_hash": "c805204af0dc8700e4b54918e99395fe", "output": "SUPPORT\nDocument [2](Title: The Role of Micro", "mapping": {"1": "1834762:1-5"}}
+{"claim_id": "723", "prompt_hash": "85147eab10e0f0c1370c5e1506296ba3", "output": "SUPPORT", "mapping": {"1": "5531479:1-6"}}
+{"claim_id": "728", "prompt_hash": "8bde29698dc634f447549b3e8f589120", "output": "SUPPORT", "mapping": {"1": "36444198:6-11"}}
+{"claim_id": "729", "prompt_hash": "61911fc520e13a78f2d77a0b5b565767", "output": "SUPPORT", "mapping": {"1": "26851674:0-4"}}
+{"claim_id": "742", "prompt_hash": "0589823595b981eb3f35aca310b7d0ac", "output": "CONTRADICT.", "mapping": {"1": "32159283:6-10"}}
+{"claim_id": "743", "prompt_hash": "46f130b1d8f5d88335f719c2777b9679", "output": "CONTRADICT.", "mapping": {"1": "32159283:6-10"}}
+{"claim_id": "744", "prompt_hash": "15b055b6a276e0b44a49d945f2428a13", "output": "SUPPORT", "mapping": {"1": "8460275:0-5"}}
+{"claim_id": "756", "prompt_hash": "4c6fc26e4ba9ca4ab3505eb257da64a2", "output": "SUPPORT\nDocument [2](Title: The Role of L", "mapping": {"1": "2831620:0-3"}}
+{"claim_id": "759", "prompt_hash": "f74ca13d5ea000d041f4d696cebb208a", "output": "SUPPORT", "mapping": {"1": "1805641:11-15"}}
+{"claim_id": "770", "prompt_hash": "c7766b3b79076d1816dc6b6846294532", "output": "SUPPORT", "mapping": {"1": "15476777:14-19"}}
+{"claim_id": "781", "prompt_hash": "65883553947afad225346d3712ebe5df", "output": "SUPPORT", "mapping": {"1": "24338780:0-5"}}
+{"claim_id": "784", "prompt_hash": "e7177044a195cdcd8b36e1dad1461cdd", "output": "SUPPORT\nDocument [2](Title: The role of microR", "mapping": {"1": "2356950:0-4"}}
+{"claim_id": "793", "prompt_hash": "f1eaa93e536898d8c51b49a1d4033b7a", "output": "CONTRADICT\nDocument [2](Title: The Role", "mapping": {"1": "8551160:0-6"}}
+{"claim_id": "805", "prompt_hash": "aa20e5afc4df49aa437a50e377ec67cb", "output": "SUPPORT\nDocument [2](Title: The role of cadher", "mapping": {"1": "22180793:4-8"}}
+{"claim_id": "808", "prompt_hash": "fd46aa5fa96fcf3e571e904aad3627c3", "output": "SUPPORT\nDocument [2](Title: The role of RNA", "mapping": {"1": "36606083:0-3"}}
+{"claim_id": "811", "prompt_hash": "828c6a7c9e87097b72595ea999200397", "output": "SUPPORT", "mapping": {"1": "19799455:4-9"}}
+{"claim_id": "823", "prompt_hash": "15805b97928c424d352a334eb1902201", "output": "SUPPORT", "mapping": {"1": "15319019:11-16"}}
+{"claim_id": "832", "prompt_hash": "059ed716f641cba859fcab352c573f16", "output": "SUPPORT", "mapping": {"1": "30303335:0-5"}}
+{"claim_id": "837", "prompt_hash": "8d3200afc817356de9df0c7d29bad314", "output": "SUPPORT", "mapping": {"1": "15928989:5-9"}}
+{"claim_id": "839", "prompt_hash": "65da7b789a2dc64a1694733d8d21d41d", "output": "SUPPORT", "mapping": {"1": "1469751:2-4"}}
+{"claim_id": "845", "prompt_hash": "8132bf0e3446fb25f2c7365503bff062", "output": "SUPPORT\nDocument [2](Title: The role of neutroph", "mapping": {"1": "17741440:0-3"}}
+{"claim_id": "847", "prompt_hash": "2f5f92a6f854e16f054794f353a17c93", "output": "SUPPORT\nDocument [2](Title: In vitro activity of", "mapping": {"1": "16787954:0-3"}}
+{"claim_id": "852", "prompt_hash": "63f60ef6fbe29bd6312ebb135f8f03b1", "output": "SUPPORT", "mapping": {"1": "13843341:8-11"}}
+{"claim_id": "859", "prompt_hash": "48113a55b11cac1713475bf3930a0f08", "output": "SUPPORT\nDocument [2](Title: The Role of Run", "mapping": {"1": "1982286:0-4"}}
+{"claim_id": "873", "prompt_hash": "99f3f30b3cbe72375a463aacb275fc91", "output": "CONTRADICT\nDocument [2](Title: The role of", "mapping": {"1": "3315558:1-6"}}
+{"claim_id": "879", "prompt_hash": "fdbe6acb76a8d6adbfac03f80019fa77", "output": "SUPPORT\nDocument [2](Title: The Dark Side of mi", "mapping": {"1": "8426046:0-4"}}
+{"claim_id": "880", "prompt_hash": "ea76857abf06136ccc9643050d969f39", "output": "SUPPORT\nDocument [2](Title: The Dark Side of mi", "mapping": {"1": "8426046:0-4"}}
+{"claim_id": "882", "prompt_hash": "3718040493f30a5f7a3d9edb8ce429b4", "output": "SUPPORT\nDocument [2](Title: Dietary carnitine", "mapping": {"1": "14803797:0-4"}}
+{"claim_id": "903", "prompt_hash": "c04d4eb06419a7ea2a66cccc44b9019f", "output": "SUPPORT", "mapping": {"1": "10648422:3-6"}}
+{"claim_id": "904", "prompt_hash": "81a841108f633cfd600d58b6d6bd639c", "output": "SUPPORT", "mapping": {"1": "7370282:2-7"}}
+{"claim_id": "911", "prompt_hash": "80111344a1778ac752f23f7d98d9fbde", "output": "SUPPORT\nDocument [2](Title: The Role of the", "mapping": {"1": "11254556:1-4"}}
+{"claim_id": "921", "prompt_hash": "ed0bc8c00a637c2502ecb3fffe730edd", "output": "SUPPORT\nDocument [2](Title: Physical activity and cogn", "mapping": {"1": "1642727:8-11"}}
+{"claim_id": "922", "prompt_hash": "446efc8311d206be59057a9f9599c4bc", "output": "CONTRADICT\nDocument [2](Title: The impact of", "mapping": {"1": "17077004:8-10"}}
+{"claim_id": "936", "prompt_hash": "0d56857821e819c9491412a95fee7a81", "output": "SUPPORT", "mapping": {"1": "5483793:0-4"}}
+{"claim_id": "957", "prompt_hash": "092bb8b1c157dc369a0373ee511bbfdb", "output": "SUPPORT\n\nDocument [2](Title: The role of pod", "mapping": {"1": "123859:0-4"}}
+{"claim_id": "960", "prompt_hash": "98c6ce067326c107fc873c6d13806398", "output": "SUPPORT", "mapping": {"1": "8780599:5-9"}}
+{"claim_id": "967", "prompt_hash": "b7ca53c506e19ca605ad303c972e47bf", "output": "SUPPORT\nDocument [2](Title: The role of actin", "mapping": {"1": "8997410:1-4"}}
+{"claim_id": "971", "prompt_hash": "e0bc5afab3b2ad56a59d503c58c5831d", "output": "SUPPORT\nDocument [2](Title: Cervical cancer screen", "mapping": {"1": "27873158:0-4"}}
+{"claim_id": "982", "prompt_hash": "5aa448c13d52066921a798993299c120", "output": "SUPPORT\nDocument [2](Title: The role of Rho", "mapping": {"1": "2988714:0-5"}}
+{"claim_id": "985", "prompt_hash": "837c8c5cc72240de4610fa89c740dc39", "output": "SUPPORT", "mapping": {"1": "6828370:1-5"}}
+{"claim_id": "993", "prompt_hash": "64b3ee93847af749268c310fe6d5c5c7", "output": "SUPPORT", "mapping": {"1": "16472469:0-5"}}
+{"claim_id": "1012", "prompt_hash": "cafcb34e3e9c7c534fb05473a9a28274", "output": "SUPPORT\nDocument [2](Title: The effectiveness of radio", "mapping": {"1": "9745001:9-13"}}
+{"claim_id": "1019", "prompt_hash": "ba3fb103cc1d066b4a0e92962df30388", "output": "SUPPORT\nDocument [2](Title: A Quantitative Framework for", "mapping": {"1": "11603066:5-8"}}
+{"claim_id": "1020", "prompt_hash": "dcac49bd5529e088c813a0460b2cc7f2", "output": "SUPPORT\nDocument [2](Title: The role of the micro", "mapping": {"1": "9433958:1-4"}}
+{"claim_id": "1021", "prompt_hash": "ae30a4cdae974e758fa08feb5468686c", "output": "SUPPORT\nDocument [2](Title: The role of the micro", "mapping": {"1": "9433958:1-4"}}
+{"claim_id": "1024", "prompt_hash": "e2324c9e2f25ad1f221713c815da443d", "output": "SUPPORT\nDocument [2](Title: Highly efficient CRIS", "mapping": {"1": "5373138:2-5"}}
+{"claim_id": "1029", "prompt_hash": "167682ff27aacab36d690ca1453757ea", "output": "SUPPORT", "mapping": {"1": "13940200:2-4"}}
+{"claim_id": "1041", "prompt_hash": "794f4c042a920799b500dd3ec9273bcc", "output": "SUPPORT", "mapping": {"1": "25254425:0-4"}}
+{"claim_id": "1049", "prompt_hash": "2f82dbf444c349d7314e2aeb541ea9a6", "output": "SUPPORT\nDocument [2](Title: The Role of R", "mapping": {"1": "12486491:3-7"}}
+{"claim_id": "1062", "prompt_hash": "57157b2e0774f1f24e18c7ec1dfd43a8", "output": "SUPPORT\n\nPlease provide the claim you want me to check and", "mapping": {"1": "20381484:6-11"}}
+{"claim_id": "1086", "prompt_hash": "65bc82d247ee9be703956ed929ab0250", "output": "SUPPORT", "mapping": {"1": "39281140:6-10"}}
+{"claim_id": "1088", "prompt_hash": "34894a429b6622e4b0e1002605059329", "output": "SUPPORT\nDocument [2](Title: The role of p5", "mapping": {"1": "37549932:0-5"}}
+{"claim_id": "1089", "prompt_hash": "1e99069ba436ed48c358a6e292ba1854", "output": "SUPPORT\nDocument [2](Title: The Role of SUM", "mapping": {"1": "17628888:5-8"}}
+{"claim_id": "1104", "prompt_hash": "e62eb3804e04f1cb61e79fc05c931d15", "output": "SUPPORT\n\nPlease provide the number of the document you would like", "mapping": {"1": "3898784:8-10"}}
+{"claim_id": "1107", "prompt_hash": "532855d1ed8cb1e70d862e1490c71e8b", "output": "SUPPORT", "mapping": {"1": "20532591:0-7"}}
+{"claim_id": "1110", "prompt_hash": "1d83911ebb23f97688d0cddbf4e597bf", "output": "SUPPORT\nExplanation: According to Document [1], high", "mapping": {"1": "13770184:13-14"}}
+{"claim_id": "1121", "prompt_hash": "4321013e67c72eecd45c9448b2173830", "output": "SUPPORT\n\nDocument [2](Title: Dendritic", "mapping": {"1": "4456756:4-8"}}
+{"claim_id": "1130", "prompt_hash": "186532d8806ae744edf0bef97cdbbb17", "output": "SUPPORT", "mapping": {"1": "17997584:0-4"}}
+{"claim_id": "1132", "prompt_hash": "6cf3b51e01d78688bd2888784730c732", "output": "SUPPORT\nDocument [2](Title: The role of T cell", "mapping": {"1": "33499189:1-5"}}
+{"claim_id": "1137", "prompt_hash": "2ea52c1b904541d43816ee001bc90982", "output": "SUPPORT\nDocument [2](Title: TNFAIP3", "mapping": {"1": "33370:4-7"}}
+{"claim_id": "1140", "prompt_hash": "e908e7876b05218348128a90ab036aae", "output": "CONTRADICT", "mapping": {"1": "12009265:11-15"}}
+{"claim_id": "1144", "prompt_hash": "2c51ec79a879acf32a5b2bdabe04bb8e", "output": "CONTRADICT", "mapping": {"1": "10071552:4-6"}}
+{"claim_id": "1146", "prompt_hash": "eb1caa81164b484964cee1e4f3f4a220", "output": "SUPPORT\nDocument [2](Title: Association between Hospital Teaching", "mapping": {"1": "13906581:10-14"}}
+{"claim_id": "1150", "prompt_hash": "4c63dd51ac770dcd615bf11befebe7fa", "output": "SUPPORT", "mapping": {"1": "11369420:3-8"}}
+{"claim_id": "1163", "prompt_hash": "74f1a02e746a5100621b4579f50db8bc", "output": "SUPPORT\nDocument [2](Title: The role of SSB", "mapping": {"1": "15305881:1-6"}}
+{"claim_id": "1180", "prompt_hash": "062ac0c68f3341411f2008d0b2edd39c", "output": "SUPPORT\nDocument [2](Title: The Role of R", "mapping": {"1": "31272411:0-4"}}
+{"claim_id": "1185", "prompt_hash": "7480bb6a9d2105f6aae0d6150b1afd69", "output": "SUPPORT", "mapping": {"1": "16737210:9-13"}}
+{"claim_id": "1187", "prompt_hash": "9c2a72a1627d76e6e93e5e21f637f466", "output": "SUPPORT\nDocument [2](Title: The Role of p", "mapping": {"1": "52873726:0-4"}}
+{"claim_id": "1202", "prompt_hash": "111b9504cc9260c862d9975f9cbfe8fa", "output": "SUPPORT\nDocument [2](Title: The role of the imm", "mapping": {"1": "3475317:0-6"}}
+{"claim_id": "1216", "prompt_hash": "224d60116caddc7611f6306a2c7a337d", "output": "SUPPORT\nDocument [2](Title: Regulation of pancre", "mapping": {"1": "24142891:0-5"}}
+{"claim_id": "1221", "prompt_hash": "cfe61ae4a624d18a0d54fe11847a0bb5", "output": "SUPPORT\nDocument [2](Title: Tumour heterogene", "mapping": {"1": "19736671:0-3"}}
+{"claim_id": "1225", "prompt_hash": "60e1fd71a16b40a8d2f1ce7f18f26944", "output": "SUPPORT", "mapping": {"1": "9650982:2-5"}}
+{"claim_id": "1232", "prompt_hash": "0c8ad6f33ce8be349b2c5947051fb5f9", "output": "SUPPORT\nDocument [2](Title: Genetic variation in the", "mapping": {"1": "13905670:0-4"}}
+{"claim_id": "1241", "prompt_hash": "f1444a33d7c93d0e52df373bbe3a83c4", "output": "SUPPORT", "mapping": {"1": "4427392:0-5"}}
+{"claim_id": "1259", "prompt_hash": "37ca0007b0259874f9247f2cd0f87684", "output": "SUPPORT\n\nDocument [2](Title: Genetic variation in", "mapping": {"1": "24341590:11-13"}}
+{"claim_id": "1262", "prompt_hash": "d73ab103df14840439a5c13354447571", "output": "CONTRADICT\nDocument [2](Title: CRISPR", "mapping": {"1": "44172171:0-5"}}
+{"claim_id": "1266", "prompt_hash": "dd70ee5831c6284072865700f76c0fb3", "output": "SUPPORT\nDocument [2](Title: Maternal and fetal", "mapping": {"1": "37480103:11-14"}}
+{"claim_id": "1270", "prompt_hash": "d4e82d7544335b1b162e4ce00b78931c", "output": "SUPPORT\nDocument [2](Title: Suicide in Pr", "mapping": {"1": "13900610:4-9"}}
+{"claim_id": "1271", "prompt_hash": "386cfce7e69aa063f9ae7d53196eba0d", "output": "CONTRADICT\nDocument [2](Title: Clinical", "mapping": {"1": "13768432:8-13"}}
+{"claim_id": "1273", "prompt_hash": "a28c90c51eb8d7fd657b357d90ed8136", "output": "SUPPORT", "mapping": {"1": "11041152:1-6"}}
+{"claim_id": "1274", "prompt_hash": "4e4a29abfb0280d13b80704d3739a33a", "output": "SUPPORT\nDocument [2](Title: The role of the T", "mapping": {"1": "4406819:5-8"}}
+{"claim_id": "1290", "prompt_hash": "1aba67da1f0edc321a3c8b78b2aa9970", "output": "SUPPORT\nDocument [2](Title: The effects of ator", "mapping": {"1": "4687948:8-11"}}
+{"claim_id": "1298", "prompt_hash": "1110eda397c5417ad7a796baf4f40b7f", "output": "CONTRADICT", "mapping": {"1": "11718220:10-14"}}
+{"claim_id": "1303", "prompt_hash": "46c37a3cff151fe5b71f72729636681d", "output": "SUPPORT\n\nDocument [2](Title: The role of fast", "mapping": {"1": "12631697:0-3"}}
+{"claim_id": "1319", "prompt_hash": "1cfdc907f5164fdf7b433b59e8ec452d", "output": "SUPPORT", "mapping": {"1": "16284655:0-4"}}
+{"claim_id": "1320", "prompt_hash": "ba0772c5303fd6b886a782a7552c5dc3", "output": "SUPPORT", "mapping": {"1": "16284655:1-5"}}
+{"claim_id": "1335", "prompt_hash": "4c646d6e87f2ca1fa722d58227ccdfce", "output": "SUPPORT\nDocument [2](Title: HLA-A*", "mapping": {"1": "27910499:1-5"}}
+{"claim_id": "1336", "prompt_hash": "54f5632b2b3f38fc6f1c4468ce636b0b", "output": "SUPPORT\nDocument [2](Title: Hematopoietic", "mapping": {"1": "27910499:1-5"}}
+{"claim_id": "1337", "prompt_hash": "e3ccb13b92eb7421dcbcecc1a99d53ce", "output": "SUPPORT", "mapping": {"1": "20231138:0-5"}}
+{"claim_id": "1339", "prompt_hash": "ec3de0464d4fbb3a310d371785cb7080", "output": "CONTRADICT\nDocument [2](Title: The role of", "mapping": {"1": "15482274:8-11"}}
+{"claim_id": "1352", "prompt_hash": "9b8c3b85c99af2be3197fe65f47fe142", "output": "SUPPORT", "mapping": {"1": "12885341:2-7"}}
+{"claim_id": "1359", "prompt_hash": "e66c56ddaf5fcd683c83ea0ebb3b3011", "output": "SUPPORT\nDocument [2](Title: Nicotine replacement ther", "mapping": {"1": "11614737:6-9"}}
+{"claim_id": "1368", "prompt_hash": "41d621d044c84170d8d4edb94062fe8f", "output": "CONTRADICT", "mapping": {"1": "2425364:10-13"}}
+{"claim_id": "1370", "prompt_hash": "30dc3700949e803fe8c440baba617f4d", "output": "CONTRADICT", "mapping": {"1": "2425364:10-13"}}
+{"claim_id": "1379", "prompt_hash": "16230b67d3c88ed73e2ebf711c942d97", "output": "SUPPORT\nDocument [2](Title: Hormonal influences", "mapping": {"1": "27123743:0-5"}}
+{"claim_id": "1382", "prompt_hash": "e9a2cfeac551c134123d9cc75d8235ce", "output": "SUPPORT\nDocument [2](Title: The Role of Gl", "mapping": {"1": "17755060:2-6"}}
+{"claim_id": "1385", "prompt_hash": "9f1894925b21f58a3f20786b1fb3fe98", "output": "SUPPORT\nDocument [2](Title: The role of the imm", "mapping": {"1": "306006:0-5"}}
+{"claim_id": "1389", "prompt_hash": "ae6b5322a8f2711b2c20350283f14e54", "output": "SUPPORT", "mapping": {"1": "23895668:0-4"}}

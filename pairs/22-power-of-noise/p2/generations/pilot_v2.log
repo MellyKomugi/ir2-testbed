@@ -1,0 +1,12 @@
+50 pilot claims, 0 widened gold windows
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.74s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.22it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.05it/s]
+phi2 closed_book: 50 generations, 89.1 per minute
+phi2 gold_only: 50 generations, 30.0 per minute
+phi2 random_k8_near: 50 generations, 22.2 per minute
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.75s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.80s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.79s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+llama2 closed_book: 50 generations, 245.0 per minute
+llama2 gold_only: 50 generations, 19.4 per minute
+llama2 random_k8_near: 50 generations, 21.2 per minute
+llama2 random_k14_near: 50 generations, 16.7 per minute

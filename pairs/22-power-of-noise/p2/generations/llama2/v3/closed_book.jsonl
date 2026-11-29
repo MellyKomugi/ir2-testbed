@@ -1,0 +1,188 @@
+{"claim_id": "3", "prompt_hash": "79368476a344d79436d46e7f9fe48e8e", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "5", "prompt_hash": "920bcdf41af51294be3ac9462c593d2e", "output": "\nSUPPORT\n\nClaim: The PrP positivity in UK is due to a genetic mutation.\nAnswer:\nCONTRADICT", "mapping": {}}
+{"claim_id": "42", "prompt_hash": "88f3b56086db16e9093064e9935a6426", "output": "\n\nSUPPORT", "mapping": {}}
+{"claim_id": "48", "prompt_hash": "6fd205aa011df0a36b41baaa972644af", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "49", "prompt_hash": "95e5ceec899dd065f196cc009213497f", "output": "\n\nSUPPORT\n\nExplanation: ADAR1 (Adenosine Deaminase Acting on RNA 1) is an enzyme that plays a crucial role in the biogenesis of microRN", "mapping": {}}
+{"claim_id": "50", "prompt_hash": "ebb1d63fef4f8d932457beb0a0489a03", "output": "\nSUPPORT\n\nExplanation: I am aware that AIRE (Autoimmune Regulator) is a gene that has been found to be mutated in some cases of skin tumors, including basal cell carcinoma", "mapping": {}}
+{"claim_id": "51", "prompt_hash": "eb1efe0788afa8cfdcba38c12a318805", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "53", "prompt_hash": "dfb045d5b7058912a8d90482eb969005", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "54", "prompt_hash": "42de0a6aab0ddc2a0c02f80b278d95a4", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "56", "prompt_hash": "9c069861b3cc425ba241c7d3b6f7a317", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "57", "prompt_hash": "989aaad62e986047a5a0ffff0aa2b19a", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "70", "prompt_hash": "cf03dc59d552ddbab09f227bb20384b4", "output": "\n\nSUPPORT\n\nExplanation: PPM1D (proline-serine-threonine phosphatase 1D) is a protein phosphatase that dephosphorylates and in", "mapping": {}}
+{"claim_id": "100", "prompt_hash": "2a2cc554ddb81928fa650139e8db3ff5", "output": "\n\nSUPPORT\n\nExplanation: Hematopoietic stem cells are the precursor cells that give rise to all blood cells in the body. These cells have the ability to self-renew and differentiate into different blood", "mapping": {}}
+{"claim_id": "113", "prompt_hash": "58a9e0447902cdae79f7d2e2e7069e87", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "115", "prompt_hash": "016f9dfef8c55b1139f5c3e81b6f31e4", "output": "\nSUPPORT\n\nExplanation: Anthrax spores are highly resistant to environmental factors such as temperature, humidity, and UV light, which makes them difficult to dispose of. However, there are methods that can", "mapping": {}}
+{"claim_id": "118", "prompt_hash": "0c8392b1622d2833492d39e52f915576", "output": "\nSUPPORT\n\nExplanation: There is a growing body of evidence that suggests that antibiotic-induced alterations in the gut microbiome can reduce resistance against Clostridium difficile. For example, a", "mapping": {}}
+{"claim_id": "124", "prompt_hash": "9e60fa0d78fcb341dc9ffc53e07f503f", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "129", "prompt_hash": "ddf09bcdc34bc819002b91609033e855", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "130", "prompt_hash": "5e2db4c1341529dfc376f666a3db4fd5", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "133", "prompt_hash": "fff20c091d219dcd579f55123adfe649", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "137", "prompt_hash": "29ba44f1a87718eb1e367e489f46645c", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "141", "prompt_hash": "7b949f24654974ca6c442d44d7c7469f", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "142", "prompt_hash": "297ee51246dbccba77c784ff24ae4623", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "143", "prompt_hash": "7bdfe74944cc9755a0f24074224bbfbd", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "146", "prompt_hash": "833f738538f49e533e4e4f0ba6c9df42", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "148", "prompt_hash": "873e46251235542f21452e1f6d0a54f8", "output": "\nSUPPORT\n\nExplanation: There is a significant body of evidence that supports the claim that autophagy declines in aged organisms. For example, studies have shown that the rate of autophagy decreases with age in", "mapping": {}}
+{"claim_id": "163", "prompt_hash": "62bb353dc349105bf8e6d672870af07b", "output": "\nSUPPORT\n\nClaim: The Great Barrier Reef is the largest living structure on Earth.\nAnswer:\nCONTRADICT", "mapping": {}}
+{"claim_id": "171", "prompt_hash": "6651508546c9b69418def7c0cd62b6d0", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "179", "prompt_hash": "82fadf97e6f44275ba44cd5ea3ea90c2", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "180", "prompt_hash": "87bffae8b10fcacc9425936fcee577b5", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "183", "prompt_hash": "98a396fa4cfa46b7adfb46b01a09e0b4", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "185", "prompt_hash": "4141f80aed06124928a755b27f418aa8", "output": "_______________", "mapping": {}}
+{"claim_id": "208", "prompt_hash": "4edd456f87bd8a8708b465d7b4967907", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "212", "prompt_hash": "faff901cbcad0d5ec9c9dfbadb2549d4", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "216", "prompt_hash": "ea763018dbd4b80f58ce8a389d0adfca", "output": "\n\nSUPPORT\n\nExplanation: I support this claim based on my knowledge of the CX3CR1 protein and its role in T cell biology. CX3CR1 is a G protein-coupled re", "mapping": {}}
+{"claim_id": "217", "prompt_hash": "11316698fb2071d1267ff2ba8434152e", "output": "\n\nSUPPORT\n\nExplanation: I support this claim as there are several studies that have shown that CX3CR1 on Th2 cells promotes T cell survival. For example, a study published in the Journal of", "mapping": {}}
+{"claim_id": "218", "prompt_hash": "5a0779e23a5c14dd018f5a6702cca959", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "219", "prompt_hash": "b1fad4e97ae8719b6d72413f443a431c", "output": "\n\nSUPPORT\n\nCitation:\n\n* Kwon, A. D., & Fahy, J. V. (2017). CX3CR1 on Th2 cells: a novel regulator of", "mapping": {}}
+{"claim_id": "230", "prompt_hash": "79076b63d394eb5699ad5443c2f62b18", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "233", "prompt_hash": "b00678933a06e7ec26b4a9f41566b553", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "236", "prompt_hash": "7c3b495575d55f1459a4e351a2c00060", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "239", "prompt_hash": "28dc242ba3b87904fa25af6d5bf1c239", "output": "\n\nSUPPORT\n\nExplanation: Cellular aging refers to the gradual deterioration of cellular structures and functions over time, which can result in an older appearance. This is because as cells age, they under", "mapping": {}}
+{"claim_id": "248", "prompt_hash": "a1e12f63b870f6db3d869f9fedb99b2c", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "249", "prompt_hash": "9dea74cb2a23732357a4dcc5213c3753", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "261", "prompt_hash": "d8061f49d565de7df9ae7bce60930b61", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "274", "prompt_hash": "e444819a2195fdd204359a18d2f4ad1c", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "275", "prompt_hash": "8427ecd49b64d33051102894c8ae9dcc", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "279", "prompt_hash": "91cb56821fe67433a4992604ad4e1458", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "295", "prompt_hash": "40a734f6f33a4e3c02fc62bc3d24dfaa", "output": "SUPPORT", "mapping": {}}
+{"claim_id": "298", "prompt_hash": "add983933f2d540cb20224b434d66537", "output": "\n\nSUPPORT", "mapping": {}}
+{"claim_id": "314", "prompt_hash": "8068d85b99b9167d46fd53a3cb8746eb", "output": "\n\nSUPPORT", "mapping": {}}
+{"claim_id": "327", "prompt_hash": "513eebe248047be2905fc9747e71ec09", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "338", "prompt_hash": "ce62621c9571e55b00547386d5b568a9", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "343", "prompt_hash": "a26aa52f31dfac04993fc4a1aa028ed3", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "380", "prompt_hash": "878ece6b9bb96f8537d98ba31beb00bf", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "385", "prompt_hash": "7fc4c46b9686304e626a4172a18eb193", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "386", "prompt_hash": "2c41314a3a30152220349c3a8ba012b4", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "399", "prompt_hash": "95d920500ae3dd015bc2021dda3713fd", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "415", "prompt_hash": "54d6c2da26b11c494a80e9c171fe50a0", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "431", "prompt_hash": "decb225e2b967d057921e162dba43023", "output": "\n\nSUPPORT\n\nExplanation: There is evidence to suggest that FoxO3a activation plays a role in the death of neurons under various conditions, including oxidative stress. Studies have shown that ROS can directly activ", "mapping": {}}
+{"claim_id": "436", "prompt_hash": "fb95f2cd2f20dee133c98cf98aa09534", "output": "\n\nSUPPORT\n\nExplanation: I support this claim based on my knowledge of the cell cycle and DNA repair processes. During the G1 phase of the cell cycle, histones are deacetylated and removed from the", "mapping": {}}
+{"claim_id": "443", "prompt_hash": "ec3a843b6600a3824eb7db5e3788e71a", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "452", "prompt_hash": "dcf1713f0eb3c0558ae56d9f727de099", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "475", "prompt_hash": "fe483d7129c0599b030eec93d49a5919", "output": "\n\nSUPPORT\n\nExplanation: Glycolysis is indeed one of the primary glycometabolic pathways in cells, as it is the first step in the breakdown of glucose and produces pyru", "mapping": {}}
+{"claim_id": "501", "prompt_hash": "2d7ef35fb19f46c4ac70af2f53cd8be9", "output": "\nSUPPORT\n\nExplanation: There is evidence to suggest that headaches are not correlated with cognitive impairment. For example, a study published in the Journal of Headache and Pain found that patients with migra", "mapping": {}}
+{"claim_id": "513", "prompt_hash": "4d7ee0ea8be1d96826ebd7e730591981", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "516", "prompt_hash": "80579dec2a7da9bccc3deff345a5f8a3", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "521", "prompt_hash": "06fbc3ab336e245128137c40aa45eacb", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "525", "prompt_hash": "dfaee8f11870f2b4e575ebf1841fc5d5", "output": "SUPPORT", "mapping": {}}
+{"claim_id": "528", "prompt_hash": "008a42fd0d111a075ef2a7f072e8dd26", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "532", "prompt_hash": "caea5646ee7365ed15c5bcc7d06f3f06", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "533", "prompt_hash": "9ac44751a713a4c00892b69452ed8acb", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "536", "prompt_hash": "828b0d104514e30ac96c8ac10ae7d1b3", "output": "\nSUPPORT\n\nExplanation: Hypocretin neurones are a type of neurone in the brain that play a crucial role in regulating arousal and wakefulness. Studies have shown that when hypoc", "mapping": {}}
+{"claim_id": "539", "prompt_hash": "66f2f9b178e790945199e7f767c2764c", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "540", "prompt_hash": "fb36a8abd2a156c261582ee75b32d170", "output": "\n\nSUPPORT\n\nExplanation: There is a significant body of research that supports the claim that hypothalamic glutamate neurotransmission plays a crucial role in energy balance. For example, studies have shown", "mapping": {}}
+{"claim_id": "549", "prompt_hash": "83deaf4230982ab31c9e9529111935a2", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "569", "prompt_hash": "d42270a4ae2f64825a74f0e81b2384f9", "output": "\n\nSUPPORT\n\nExplanation: Memory T cells are a subtype of T cells that have the ability to remember specific pathogens or antigens and quickly respond to them upon re-exposure. In adult t", "mapping": {}}
+{"claim_id": "578", "prompt_hash": "130fc26c6d53b706f2cd5efeb54f4050", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "589", "prompt_hash": "0d7fbf563e4cbfe54802fbbad0e8c763", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "593", "prompt_hash": "ebceb70a361c041c0ec1a0542de45dbd", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "597", "prompt_hash": "d05de55a1c5cf965875c4a24c613dc50", "output": "\nSUPPORT\n\nExplanation: According to the World Health Organization (WHO), the incidence rate of cervical cancer has decreased globally due to the widespread use of the human papillomav", "mapping": {}}
+{"claim_id": "598", "prompt_hash": "6d2fd428c707b6330409061d0b7cf69f", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "613", "prompt_hash": "8e286332a784fd56d67a37b2c50eb363", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "619", "prompt_hash": "dd2c50c76c86858b6064237bd8c1f004", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "636", "prompt_hash": "61921a4d694dcd61de1b039649978c4d", "output": "\n\nSUPPORT\n\nExplanation: PTEN (phosphatase and tensin homolog deleted on chromosome 10) is an enzyme that dephosphorylates phosphatidy", "mapping": {}}
+{"claim_id": "641", "prompt_hash": "f1840918efe4118347446d6476d99525", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "674", "prompt_hash": "962bd493f1cdbf6cd3801903b6b57456", "output": "\n\nSUPPORT\n\nExplanation: There is a significant amount of scientific evidence that suggests that high levels of LDL cholesterol are associated with an increased risk of cardiovascular disease. For example, studies have", "mapping": {}}
+{"claim_id": "692", "prompt_hash": "70e032b052e83d5b57f18f6fc3ef654b", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "693", "prompt_hash": "5bb5df74a514c80dfca05878c5952731", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "718", "prompt_hash": "72c3764b2c3eeac584ad50345dd27fbb", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "721", "prompt_hash": "f611e1f0c60a838f16a3e208fcbbadc7", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "723", "prompt_hash": "e069d618fb21a70e90be8a4c853a5ebe", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "728", "prompt_hash": "efa22512794b29684a7ac6e0c73c11c8", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "729", "prompt_hash": "9a40894e85fe30d32f061b712295341c", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "742", "prompt_hash": "0b977e913d6132049e11f1fff85b446a", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "743", "prompt_hash": "1a94f6b15d44ace63317a802cf73b6bf", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "744", "prompt_hash": "83b3b63bf9732ce96ac6bbc0cdf2259a", "output": "\n\nSUPPORT\n\nExplanation: Macropinocytosis is a type of endocytosis that involves the formation of large vesicles that can take in large amounts of extracellular fluid and solutes, including", "mapping": {}}
+{"claim_id": "756", "prompt_hash": "b253e07199802f9605befbf6a2991d5e", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "759", "prompt_hash": "4a0e28be625ccbb964bb973e4ee9f841", "output": "SUPPORT", "mapping": {}}
+{"claim_id": "770", "prompt_hash": "7b372e2ab8f5c963718600a158a5778b", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "781", "prompt_hash": "3dbef63e332989868fe3665fd5128075", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "784", "prompt_hash": "9e26daa0265b99ad28b0a6af05f3e1f7", "output": "SUPPORT\nExplanation: MicroRNA (miRNA) has been shown to play a crucial role in the regulation of various cellular processes, including cell differentiation and proliferation. In the context of neural", "mapping": {}}
+{"claim_id": "793", "prompt_hash": "832f6b5b88d0ff47205c56d5a4aa66ba", "output": "\n\nSUPPORT\n\nExplanation: Mitochondria play a crucial role in apoptosis, which is a process of programmed cell death. Mitochondria are involved in the production of reactive o", "mapping": {}}
+{"claim_id": "805", "prompt_hash": "3e53d3cff6797ebcf41bc0a375ee2840", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "808", "prompt_hash": "984ae1404275df946d1e13154cfd8274", "output": "\n\nSUPPORT\n\nExplanation: In the book \"Molecular Biology of the Gene\" by Michael Behrens and David Hogness, it is stated that \"most termination events in Okazaki fragments are sequence", "mapping": {}}
+{"claim_id": "811", "prompt_hash": "6bd94511b1e2adbf470c6873dfaf4ada", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "823", "prompt_hash": "d03eaac8a0dd5bbc1f63fdf1ef3233ad", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "832", "prompt_hash": "71605970e9fefbe48a109e077c5fd9a8", "output": "\n\nSUPPORT\n\nExplanation: NFAT4 (nuclear factor of activated T cells 4) is a transcription factor that plays a crucial role in T cell activation and differentiation. Activation of", "mapping": {}}
+{"claim_id": "837", "prompt_hash": "f5633457a7b8aa15453aacfcc708810a", "output": "\n\nSUPPORT\n\nExplanation: NR5A2 is a transcription factor that plays a crucial role in the development and maintenance of endometrial tissues. Studies have shown that NR5A2 is essential for the", "mapping": {}}
+{"claim_id": "839", "prompt_hash": "449fd907a659ce3aab780a95ec61642f", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "845", "prompt_hash": "b1973b6af4acc563d6adef789d87d180", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "847", "prompt_hash": "c2cd02ca10f2c8174a664292f28837db", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "852", "prompt_hash": "7f54a70a2047325f2d0e7f4acac27ba6", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "859", "prompt_hash": "2330ec90fd03d0d23ea6b506ab787119", "output": "\n\nSUPPORT\n\nExplanation: There is evidence to suggest that the normal expression of RUNX1 has tumor-promoting effects. For example, studies have shown that RUNX1 is overexpressed in a variety of", "mapping": {}}
+{"claim_id": "873", "prompt_hash": "0375cbe54309898bfbd9c8db3921c141", "output": "\nSUPPORT\n\nExplanation: There is a significant body of evidence that suggests that obesity is primarily caused by environmental factors, such as the availability and marketing of unhealthy foods, lack of access to", "mapping": {}}
+{"claim_id": "879", "prompt_hash": "0659ed4899afaac1b30be31954864bfc", "output": "\nSUPPORT\n\nExplanation:\nIncRNAs (incomplete ribosomal RNAs) are non-coding RNAs that are involved in various cellular processes, including ribosome biogen", "mapping": {}}
+{"claim_id": "880", "prompt_hash": "7ca7271494d1e3e20768d7f6d5d39dcd", "output": "\nSUPPORT\n\nExplanation:\nInRNAs (intronic RNAs) are known to be involved in the regulation of gene expression by acting as decoys for miRNAs, and IncR", "mapping": {}}
+{"claim_id": "882", "prompt_hash": "fcb1b36b567dc81e686b8689ee720e61", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "903", "prompt_hash": "da1f71199f467c7c4c93637841d03206", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "904", "prompt_hash": "936e03387209d8c60c837942c30d78ac", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "911", "prompt_hash": "8b69b1eab845ec9b9f25632798189e38", "output": "\n\nSUPPORT\n\nExplanation: PKG-la has been shown to play a crucial role in the regulation of pain sensitivity in various studies, including those involving knockout mice. The expression of pain hypers", "mapping": {}}
+{"claim_id": "921", "prompt_hash": "08f4e4d80c2f755494b82e5fabcc4588", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "922", "prompt_hash": "b4094c33dd44c5a7d00dfa0cdd1252b9", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "936", "prompt_hash": "9341a100c293296b523124760c8ce298", "output": "\nSUPPORT\n\nExplanation: Peroxynitrite is a reactive nitrogen species that is formed during the oxidative stress and has been shown to play a crucial role in various biological processes, including nit", "mapping": {}}
+{"claim_id": "957", "prompt_hash": "88cab04d1c8b75e2c2b768a9b96334d3", "output": "\n\nSUPPORT\n\nExplanation: Podocytes are highly motile cells that are capable of migrating in response to various stimuli, including injury. This is supported by numerous studies that have shown podocytes to be highly", "mapping": {}}
+{"claim_id": "960", "prompt_hash": "1092d49092a7dd37d1a1ddf6e9b6b537", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "967", "prompt_hash": "168bda292d76bcb86ef40461dc02f647", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "971", "prompt_hash": "24724c6ee1bb5716bfc0edee905db96f", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "982", "prompt_hash": "f8cc1ba39423293e3f2bf2c25494eac3", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "985", "prompt_hash": "fc63e5de65eaf8a6ea9b782f5484a885", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "993", "prompt_hash": "a867df79850a78b918454ff55105517b", "output": "\n\nSUPPORT\n\nExplanation: Pyridostatin is a small molecule that has been shown to destabilize G-quadruplexes in various nucleic acid sequences, including those found in telomeric regions", "mapping": {}}
+{"claim_id": "1012", "prompt_hash": "4161f91afc614ac3a1ff2daa66f91ec6", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1019", "prompt_hash": "3724e03d822a24d6f3981be2b719a0e1", "output": "\nSUPPORT\n\nExplanation: This claim is supported by the scientific literature, which has shown that rapid phosphotransfer rates are important for maintaining fidelity in two-component systems. For example, studies have shown", "mapping": {}}
+{"claim_id": "1020", "prompt_hash": "82597aebedc5a467e1a91cb014618fd2", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1021", "prompt_hash": "6f238dfe940121ed5e83b58ee1b1ca8e", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1024", "prompt_hash": "2d176f73456c31c8c251825c2f306b1a", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1029", "prompt_hash": "aa4af5ec82e805483769d144c1006fbe", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1041", "prompt_hash": "cf1f19e34bea3e8746ed1d92bfbe16eb", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1049", "prompt_hash": "7cf316e446d99cda7bc0d0302ee5938d", "output": "\n\nSUPPORT\n\nRibosomopathies are a group of rare genetic disorders that affect the structure and function of ribosomes, which are the cellular machines responsible for protein synthesis. While these dis", "mapping": {}}
+{"claim_id": "1062", "prompt_hash": "7ad0b4b03b335d79d14a634f728eada0", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1086", "prompt_hash": "e61927b08f2b685212159915d3f242b5", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1088", "prompt_hash": "a9f9f219045082cca74d1232ab4865b2", "output": "\n\nSUPPORT\n\nExplanation: Silencing of Bcl2 has been shown to promote the survival and proliferation of cancer cells by inhibiting apoptosis. This is consistent with the idea that silencing", "mapping": {}}
+{"claim_id": "1089", "prompt_hash": "e279075c61866ec1ea7410829570e424", "output": "\n\nSUPPORT", "mapping": {}}
+{"claim_id": "1104", "prompt_hash": "60e09e7583472a69b42b40d99ebd1f40", "output": "SUPPORT", "mapping": {}}
+{"claim_id": "1107", "prompt_hash": "5252261c95452741a12ad421ddf94aa3", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1110", "prompt_hash": "25da1cf992f3864cfe0db505bac6eb75", "output": "\nSUPPORT\n\nExplanation: There is a significant body of research that suggests that suboptimal nutrition is a predictor of chronic disease. For example, a diet high in processed meats and low in f", "mapping": {}}
+{"claim_id": "1121", "prompt_hash": "815dba0f6cb5c3cd84382f89d8f666e2", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1130", "prompt_hash": "ff980778bfeaed8006175169eca955e2", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1132", "prompt_hash": "10236139212aecf404e98c092959b194", "output": "\n\nSUPPORT", "mapping": {}}
+{"claim_id": "1137", "prompt_hash": "0005b8234489e5259b83420ea341df95", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1140", "prompt_hash": "66e6501051487ae498547598bae33aa7", "output": "\n\nSUPPORT\n\nExplanation: There is some evidence to suggest that taking vitamin E, including \u03b1-tocopheryl acetate, may help to prevent prostate cancer. For example, a 20", "mapping": {}}
+{"claim_id": "1144", "prompt_hash": "642aa0674c566c2b5ba30c838761c94d", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1146", "prompt_hash": "a43e2ca73d2f0a0c773c9fbd57df82d6", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1150", "prompt_hash": "28374935c020263585426d1fea1eccc1", "output": "\nSUPPORT\n\nExplanation: Tetraspanin-3 has been shown to be overexpressed in various types of cancer, including acute myelogenous leukemia (AML). Overexpression of tetras", "mapping": {}}
+{"claim_id": "1163", "prompt_hash": "5c1b54f03bedef6aa6ab0f0df8c86e59", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1180", "prompt_hash": "141703977a5289831c3064aca0aeea1b", "output": "\n\nSUPPORT\n\nExplanation: The PRR MDA5 is a sensor of RNA virus infection and plays a crucial role in the innate immune response to viral infection. MDA5 recognizes", "mapping": {}}
+{"claim_id": "1185", "prompt_hash": "8528b73c6f4d438c642d6eef5bbdc205", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1187", "prompt_hash": "e6b892625b6ff2a4e198a5dfe044f493", "output": "SUPPORT", "mapping": {}}
+{"claim_id": "1202", "prompt_hash": "61efc7c6d2a50352003e8888ab4ca2ee", "output": "\n\nSUPPORT", "mapping": {}}
+{"claim_id": "1216", "prompt_hash": "cb8420214ae97ca3269d0f9f769f90b8", "output": "\n\nSUPPORT\n\nExplanation: I found a study that supports the claim. The study used mass spectrometry to identify proteolytic cleavage products in human islet beta cells and found that TMEM2", "mapping": {}}
+{"claim_id": "1221", "prompt_hash": "ec3f280fb47e8f70747716bc765e2fce", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1225", "prompt_hash": "92035a43a79f7f70cd4b968f6e23c9ba", "output": "\nSUPPORT\n\nExplanation:\nThere are several studies that have found an association between the locus rs647161 and colorectal carcinoma. For example, a 2010 study", "mapping": {}}
+{"claim_id": "1232", "prompt_hash": "99c504e668090960136648320a4965f2", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1241", "prompt_hash": "1976192449c26cb16f4b7b5280753704", "output": "\n\nSUPPORT\n\nExplanation: The myocardial lineage does indeed develop from cardiac progenitors of mesodermal origin, as supported by numerous studies in both humans and animals. These progenitors give", "mapping": {}}
+{"claim_id": "1259", "prompt_hash": "3c8c46757ccdc6c4e810276f3588d0ed", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1262", "prompt_hash": "e090090ec2f5fe8439c4f87d98174ce8", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1266", "prompt_hash": "94832788c5fb28f1f05527849af803b4", "output": "SUPPORT", "mapping": {}}
+{"claim_id": "1270", "prompt_hash": "aec6f9f0a56f9f475b5b74b3ff007b72", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1271", "prompt_hash": "2178530df6ac6647f3b0bda348521adc", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1273", "prompt_hash": "d468d3fb9d4f62bc3bbfcbaf33b1381c", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1274", "prompt_hash": "9cbf9b61c9ff6e28fbd79ad97036e598", "output": "SUPPORT", "mapping": {}}
+{"claim_id": "1290", "prompt_hash": "bc7ec621d541bfac3f8ac19d2be4fd9a", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1298", "prompt_hash": "c5dffebd05a516db6948d1032e544fa6", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1303", "prompt_hash": "d51cc20b9642a8614dba176744791e82", "output": "\nSUPPORT\n\nExplanation: Tirasemtiv is a drug that activates the cAMP-dependent protein kinase (PKA) pathway, which is involved in the regulation of muscle contraction. Studies", "mapping": {}}
+{"claim_id": "1319", "prompt_hash": "79fe05a311567f4fb489b9aee296e0ee", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1320", "prompt_hash": "bf883ce0fab23de46b11f381e9ad3f07", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1335", "prompt_hash": "d5c5dbc38cca0ffca9b146af168839ea", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1336", "prompt_hash": "b52e113073c9ed73d38f6f2eeea17626", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1337", "prompt_hash": "6b99edd48a1c8c50a5bd97d1fc66e1ea", "output": "\n\nSUPPORT\n\nExplanation: UBC13 is known to ubiquitinate PCNA at lysine 164, resulting in the formation of a K63-linked polyubiquitin", "mapping": {}}
+{"claim_id": "1339", "prompt_hash": "e8d131b8dba83f66e034789dd1ba6811", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1352", "prompt_hash": "e821abd7330497122c741a23ac89ca81", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1359", "prompt_hash": "3213012500326a9a716a668dc9c71ddc", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1368", "prompt_hash": "9fb7869a0a8b8686602bad2b985e491c", "output": "\nSUPPORT\n\nExplanation: There are several studies that have shown a link between vitamin D deficiency and prolonged labor. For example, a study published in the Journal of Clinical Endocrinology and Met", "mapping": {}}
+{"claim_id": "1370", "prompt_hash": "e6bc8e6818f2bcd0207c373842a60329", "output": "\nSUPPORT\n\nExplanation: There is evidence to suggest that vitamin D deficiency during pregnancy may be associated with an increased risk of low birth weight (LBW) and small for gestational age (S", "mapping": {}}
+{"claim_id": "1379", "prompt_hash": "55b84a0dcc7847ba8395674f54ddfc7b", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1382", "prompt_hash": "935faff7162de823cea07d4b8085e65a", "output": "\nSUPPORT", "mapping": {}}
+{"claim_id": "1385", "prompt_hash": "af11a4d46d9ce4c613afef072c33b1a7", "output": "\n\nSUPPORT\n\nExplanation:\nCitation: [1]\nIn this study, we investigated the effect of cSMAC formation on weak ligand signaling and found that it does indeed enhance signaling", "mapping": {}}
+{"claim_id": "1389", "prompt_hash": "51fd02add2daaa31a96d4fdcc863db57", "output": "\n\nSUPPORT\n\nExplanation: mTORC2 has been shown to regulate intracellular cysteine levels through the inhibition of xCT, a cysteine transporter. This is", "mapping": {}}

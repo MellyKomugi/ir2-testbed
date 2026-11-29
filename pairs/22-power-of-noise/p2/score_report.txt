@@ -1,0 +1,240 @@
+== phi2 ==
+v3         bge_k1_far       n 188  acc 0.569  bal 0.643  recS 51/124 recC 56/64  none  0 nores  0  wf 188 accwf 0.569  predS  59 predC 129  goldcite 1st 174 any 176 mrr 0.931 stolen 14 header 0
+v3         bge_k1_near      n 188  acc 0.590  bal 0.674  recS 51/124 recC 60/64  none  0 nores  0  wf 188 accwf 0.590  predS  55 predC 133  goldcite 1st 122 any 153 mrr 0.727 stolen 65 header 1
+v3         bge_k2_far       n 188  acc 0.612  bal 0.668  recS 61/124 recC 54/64  none  0 nores  0  wf 188 accwf 0.612  predS  71 predC 117  goldcite 1st 179 any 183 mrr 0.963 stolen 9 header 0
+v3         bge_k2_mid       n 188  acc 0.559  bal 0.650  recS 45/124 recC 60/64  none  0 nores  0  wf 188 accwf 0.559  predS  49 predC 139  goldcite 1st 80 any 116 mrr 0.514 stolen 106 header 2
+v3         bge_k2_near      n 188  acc 0.612  bal 0.687  recS 56/124 recC 59/64  none  0 nores  0  wf 188 accwf 0.612  predS  61 predC 127  goldcite 1st 136 any 141 mrr 0.736 stolen 49 header 3
+v3         bge_k4_far       n 188  acc 0.649  bal 0.707  recS 65/124 recC 57/64  none  0 nores  0  wf 188 accwf 0.649  predS  72 predC 116  goldcite 1st 181 any 184 mrr 0.971 stolen 5 header 1
+v3         bge_k4_mid       n 188  acc 0.596  bal 0.675  recS 53/124 recC 59/64  none  0 nores  0  wf 188 accwf 0.596  predS  58 predC 130  goldcite 1st 86 any 93 mrr 0.472 stolen 85 header 16
+v3         bge_k4_near      n 188  acc 0.649  bal 0.723  recS 61/124 recC 61/64  none  0 nores  0  wf 188 accwf 0.649  predS  64 predC 124  goldcite 1st 74 any 80 mrr 0.408 stolen 56 header 57
+v3         bge_k6_far       n 188  acc 0.574  bal 0.647  recS 52/124 recC 56/64  none  0 nores  0  wf 188 accwf 0.574  predS  60 predC 128  goldcite 1st 184 any 184 mrr 0.979 stolen 0 header 4
+v3         bge_k6_mid       n 188  acc 0.543  bal 0.638  recS 42/124 recC 60/64  none  0 nores  0  wf 188 accwf 0.543  predS  46 predC 142  goldcite 1st 20 any 30 mrr 0.127 stolen 140 header 27
+v3         bge_k6_near      n 188  acc 0.585  bal 0.674  recS 49/124 recC 61/64  none  0 nores  0  wf 188 accwf 0.585  predS  52 predC 136  goldcite 1st 21 any 23 mrr 0.117 stolen 55 header 112
+v3         bge_k8_far       n 188  acc 0.569  bal 0.651  recS 49/124 recC 58/64  none  0 nores  0  wf 188 accwf 0.569  predS  55 predC 133  goldcite 1st 162 any 162 mrr 0.862 stolen 0 header 18
+v3         bge_k8_mid       n 188  acc 0.537  bal 0.634  recS 41/124 recC 60/64  none  0 nores  0  wf 188 accwf 0.537  predS  45 predC 143  goldcite 1st 10 any 11 mrr 0.054 stolen 80 header 95
+v3         bge_k8_near      n 188  acc 0.532  bal 0.634  recS 39/124 recC 61/64  none  0 nores  0  wf 188 accwf 0.532  predS  42 predC 146  goldcite 1st 0 any 0 mrr 0.000 stolen 20 header 167
+v3         bm25_k1_far      n 188  acc 0.596  bal 0.667  recS 55/124 recC 57/64  none  0 nores  0  wf 188 accwf 0.596  predS  62 predC 126  goldcite 1st 176 any 179 mrr 0.944 stolen 12 header 0
+v3         bm25_k1_near     n 188  acc 0.638  bal 0.714  recS 59/124 recC 61/64  none  0 nores  0  wf 188 accwf 0.638  predS  62 predC 126  goldcite 1st 122 any 142 mrr 0.698 stolen 66 header 0
+v3         bm25_k2_far      n 188  acc 0.585  bal 0.648  recS 56/124 recC 54/64  none  0 nores  0  wf 188 accwf 0.585  predS  66 predC 122  goldcite 1st 180 any 185 mrr 0.969 stolen 8 header 0
+v3         bm25_k2_mid      n 188  acc 0.559  bal 0.646  recS 46/124 recC 59/64  none  0 nores  0  wf 188 accwf 0.559  predS  51 predC 137  goldcite 1st 90 any 118 mrr 0.546 stolen 98 header 0
+v3         bm25_k2_near     n 188  acc 0.612  bal 0.691  recS 55/124 recC 60/64  none  0 nores  0  wf 188 accwf 0.612  predS  59 predC 129  goldcite 1st 143 any 151 mrr 0.781 stolen 44 header 1
+v3         bm25_k4_far      n 188  acc 0.654  bal 0.696  recS 70/124 recC 53/64  none  0 nores  0  wf 188 accwf 0.654  predS  81 predC 107  goldcite 1st 181 any 182 mrr 0.965 stolen 5 header 2
+v3         bm25_k4_mid      n 188  acc 0.559  bal 0.635  recS 49/124 recC 56/64  none  0 nores  0  wf 188 accwf 0.559  predS  57 predC 131  goldcite 1st 84 any 95 mrr 0.469 stolen 89 header 14
+v3         bm25_k4_near     n 188  acc 0.596  bal 0.675  recS 53/124 recC 59/64  none  0 nores  0  wf 188 accwf 0.596  predS  58 predC 130  goldcite 1st 75 any 81 mrr 0.415 stolen 64 header 49
+v3         bm25_k6_far      n 188  acc 0.596  bal 0.671  recS 54/124 recC 58/64  none  0 nores  0  wf 188 accwf 0.596  predS  60 predC 128  goldcite 1st 186 any 186 mrr 0.989 stolen 0 header 2
+v3         bm25_k6_mid      n 188  acc 0.521  bal 0.611  recS 41/124 recC 57/64  none  0 nores  0  wf 188 accwf 0.521  predS  48 predC 140  goldcite 1st 26 any 32 mrr 0.149 stolen 142 header 20
+v3         bm25_k6_near     n 188  acc 0.574  bal 0.666  recS 47/124 recC 61/64  none  0 nores  0  wf 188 accwf 0.574  predS  50 predC 138  goldcite 1st 21 any 25 mrr 0.120 stolen 53 header 114
+v3         bm25_k8_far      n 188  acc 0.590  bal 0.667  recS 53/124 recC 58/64  none  0 nores  0  wf 188 accwf 0.590  predS  59 predC 129  goldcite 1st 170 any 170 mrr 0.904 stolen 0 header 13
+v3         bm25_k8_mid      n 188  acc 0.532  bal 0.630  recS 40/124 recC 60/64  none  0 nores  0  wf 188 accwf 0.532  predS  44 predC 144  goldcite 1st 8 any 9 mrr 0.044 stolen 99 header 78
+v3         bm25_k8_near     n 188  acc 0.569  bal 0.670  recS 44/124 recC 63/64  none  0 nores  0  wf 188 accwf 0.569  predS  45 predC 143  goldcite 1st 2 any 2 mrr 0.011 stolen 27 header 158
+v3         closed_book      n 188  acc 0.612  bal 0.619  recS 74/124 recC 41/64  none  0 nores  0  wf 188 accwf 0.612  predS  97 predC  91  goldcite 1st 0 any 0 mrr 0.000 stolen 0 header 0
+v3         gold_only        n 188  acc 0.755  bal 0.765  recS 91/124 recC 51/64  none  0 nores  0  wf 188 accwf 0.755  predS 104 predC  84  goldcite 1st 188 any 188 mrr 1.000 stolen 0 header 0
+v3         mixed_bge        n 188  acc 0.548  bal 0.642  recS 43/124 recC 60/64  none  2 nores  0  wf 186 accwf 0.554  predS  46 predC 140  goldcite 1st 2 any 2 mrr 0.011 stolen 1 header 185
+v3         mixed_bm25       n 188  acc 0.548  bal 0.642  recS 43/124 recC 60/64  none  0 nores  0  wf 188 accwf 0.548  predS  47 predC 141  goldcite 1st 1 any 1 mrr 0.005 stolen 2 header 185
+v3         random_k1_far    n 188  acc 0.606  bal 0.683  recS 55/124 recC 59/64  none  0 nores  0  wf 188 accwf 0.606  predS  60 predC 128  goldcite 1st 186 any 188 mrr 0.995 stolen 2 header 0
+v3         random_k1_near   n 188  acc 0.633  bal 0.710  recS 58/124 recC 61/64  none  0 nores  0  wf 188 accwf 0.633  predS  61 predC 127  goldcite 1st 170 any 173 mrr 0.911 stolen 14 header 4
+v3         random_k2_far    n 188  acc 0.628  bal 0.676  recS 65/124 recC 53/64  none  0 nores  0  wf 188 accwf 0.628  predS  76 predC 112  goldcite 1st 187 any 188 mrr 0.997 stolen 1 header 0
+v3         random_k2_mid    n 188  acc 0.559  bal 0.654  recS 44/124 recC 61/64  none  0 nores  0  wf 188 accwf 0.559  predS  47 predC 141  goldcite 1st 155 any 163 mrr 0.846 stolen 33 header 0
+v3         random_k2_near   n 188  acc 0.644  bal 0.700  recS 65/124 recC 56/64  none  0 nores  0  wf 188 accwf 0.644  predS  73 predC 115  goldcite 1st 174 any 174 mrr 0.926 stolen 2 header 12
+v3         random_k4_far    n 188  acc 0.691  bal 0.713  recS 80/124 recC 50/64  none  0 nores  0  wf 188 accwf 0.691  predS  94 predC  94  goldcite 1st 187 any 187 mrr 0.995 stolen 1 header 0
+v3         random_k4_mid    n 188  acc 0.612  bal 0.683  recS 57/124 recC 58/64  none  0 nores  0  wf 188 accwf 0.612  predS  63 predC 125  goldcite 1st 116 any 123 mrr 0.629 stolen 51 header 21
+v3         random_k4_near   n 188  acc 0.697  bal 0.740  recS 75/124 recC 56/64  none  0 nores  0  wf 188 accwf 0.697  predS  83 predC 105  goldcite 1st 94 any 94 mrr 0.500 stolen 14 header 80
+v3         random_k6_far    n 188  acc 0.644  bal 0.688  recS 68/124 recC 53/64  none  0 nores  0  wf 188 accwf 0.644  predS  79 predC 109  goldcite 1st 187 any 187 mrr 0.995 stolen 0 header 0
+v3         random_k6_mid    n 188  acc 0.553  bal 0.635  recS 47/124 recC 57/64  none  0 nores  0  wf 188 accwf 0.553  predS  54 predC 134  goldcite 1st 65 any 69 mrr 0.353 stolen 80 header 40
+v3         random_k6_near   n 188  acc 0.606  bal 0.686  recS 54/124 recC 60/64  none  0 nores  0  wf 188 accwf 0.606  predS  58 predC 130  goldcite 1st 11 any 11 mrr 0.059 stolen 4 header 172
+v3         random_k8_far    n 188  acc 0.606  bal 0.660  recS 61/124 recC 53/64  none  0 nores  0  wf 188 accwf 0.606  predS  72 predC 116  goldcite 1st 179 any 179 mrr 0.952 stolen 0 header 1
+v3         random_k8_mid    n 188  acc 0.516  bal 0.618  recS 37/124 recC 60/64  none  1 nores  0  wf 187 accwf 0.519  predS  40 predC 147  goldcite 1st 44 any 45 mrr 0.235 stolen 28 header 108
+v3         random_k8_near   n 188  acc 0.564  bal 0.654  recS 46/124 recC 60/64  none  1 nores  0  wf 186 accwf 0.570  predS  49 predC 138  goldcite 1st 0 any 0 mrr 0.000 stolen 0 header 187
+v3         top3_bge         n 188  acc 0.580  bal 0.659  recS 51/124 recC 58/64  none  0 nores  0  wf 188 accwf 0.580  predS  57 predC 131  goldcite 1st 140 any 144 mrr 0.753 stolen 46 header 2
+v3         top3_bm25        n 188  acc 0.585  bal 0.663  recS 52/124 recC 58/64  none  0 nores  0  wf 188 accwf 0.585  predS  58 predC 130  goldcite 1st 135 any 139 mrr 0.728 stolen 51 header 2
+v3_heads   bge_k4_near      n 188  acc 0.638  bal 0.703  recS 62/124 recC 58/64  none  0 nores  0  wf 188 accwf 0.638  predS  68 predC 120  goldcite 1st 78 any 84 mrr 0.428 stolen 64 header 45
+v3_heads   bm25_k4_near     n 188  acc 0.622  bal 0.691  recS 59/124 recC 58/64  none  0 nores  0  wf 188 accwf 0.622  predS  65 predC 123  goldcite 1st 71 any 76 mrr 0.391 stolen 70 header 47
+v3_randwin bge_k4_near      n 188  acc 0.644  bal 0.711  recS 62/124 recC 59/64  none  0 nores  0  wf 188 accwf 0.644  predS  67 predC 121  goldcite 1st 74 any 79 mrr 0.405 stolen 57 header 56
+v3_randwin bm25_k4_near     n 188  acc 0.596  bal 0.671  recS 54/124 recC 58/64  none  0 nores  0  wf 188 accwf 0.596  predS  60 predC 128  goldcite 1st 84 any 90 mrr 0.461 stolen 55 header 49
+e3         closed_book      n 188  acc 0.686  bal 0.547  recS 122/124 recC 7/64  none 10 nores 10  wf 178 accwf 0.725  predS 171 predC   7  goldcite 1st 0 any 0 mrr 0.000 stolen 0 header 0
+e3         gold_only        n 188  acc 0.771  bal 0.740  recS 104/124 recC 41/64  none 10 nores  8  wf 177 accwf 0.814  predS 121 predC  57  goldcite 1st 0 any 0 mrr 0.000 stolen 0 header 0
+e3         random_k8_near   n 188  acc 0.117  bal 0.092  recS 21/124 recC 1/64  none 159 nores  2  wf  23 accwf 0.783  predS  28 predC   1  goldcite 1st 0 any 0 mrr 0.000 stolen 0 header 0
+== llama2 ==
+v3         bge_k10_far      n 188  acc 0.665  bal 0.512  recS 123/124 recC 2/64  none  0 nores  0  wf 188 accwf 0.665  predS 185 predC   3  goldcite 1st 150 any 150 mrr 0.798 stolen 29 header 0
+v3         bge_k10_mid      n 188  acc 0.676  bal 0.531  recS 122/124 recC 5/64  none  0 nores  0  wf 188 accwf 0.676  predS 181 predC   7  goldcite 1st 121 any 141 mrr 0.672 stolen 61 header 0
+v3         bge_k10_near     n 188  acc 0.676  bal 0.531  recS 122/124 recC 5/64  none  0 nores  0  wf 188 accwf 0.676  predS 181 predC   7  goldcite 1st 84 any 110 mrr 0.478 stolen 97 header 0
+v3         bge_k12_far      n 188  acc 0.670  bal 0.519  recS 123/124 recC 3/64  none  0 nores  0  wf 188 accwf 0.670  predS 184 predC   4  goldcite 1st 160 any 160 mrr 0.851 stolen 22 header 0
+v3         bge_k12_mid      n 188  acc 0.681  bal 0.535  recS 123/124 recC 5/64  none  0 nores  0  wf 188 accwf 0.681  predS 182 predC   6  goldcite 1st 93 any 131 mrr 0.558 stolen 90 header 0
+v3         bge_k12_near     n 188  acc 0.665  bal 0.523  recS 120/124 recC 5/64  none  0 nores  0  wf 188 accwf 0.665  predS 179 predC   9  goldcite 1st 72 any 104 mrr 0.416 stolen 104 header 0
+v3         bge_k14_far      n 188  acc 0.660  bal 0.504  recS 123/124 recC 1/64  none  0 nores  0  wf 188 accwf 0.660  predS 186 predC   2  goldcite 1st 160 any 160 mrr 0.851 stolen 20 header 0
+v3         bge_k14_mid      n 188  acc 0.670  bal 0.527  recS 121/124 recC 5/64  none  0 nores  0  wf 188 accwf 0.670  predS 180 predC   8  goldcite 1st 80 any 98 mrr 0.444 stolen 105 header 0
+v3         bge_k14_near     n 188  acc 0.681  bal 0.539  recS 122/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.681  predS 180 predC   8  goldcite 1st 76 any 97 mrr 0.423 stolen 103 header 0
+v3         bge_k1_far       n 188  acc 0.707  bal 0.585  recS 120/124 recC 13/64  none  0 nores  0  wf 188 accwf 0.707  predS 171 predC  17  goldcite 1st 185 any 185 mrr 0.984 stolen 3 header 0
+v3         bge_k1_near      n 188  acc 0.718  bal 0.601  recS 120/124 recC 15/64  none  0 nores  0  wf 188 accwf 0.718  predS 169 predC  19  goldcite 1st 108 any 109 mrr 0.577 stolen 80 header 0
+v3         bge_k2_far       n 188  acc 0.676  bal 0.527  recS 123/124 recC 4/64  none  0 nores  0  wf 188 accwf 0.676  predS 183 predC   5  goldcite 1st 177 any 177 mrr 0.941 stolen 11 header 0
+v3         bge_k2_mid       n 188  acc 0.681  bal 0.543  recS 121/124 recC 7/64  none  0 nores  0  wf 188 accwf 0.681  predS 178 predC  10  goldcite 1st 127 any 127 mrr 0.676 stolen 61 header 0
+v3         bge_k2_near      n 188  acc 0.697  bal 0.562  recS 122/124 recC 9/64  none  0 nores  0  wf 188 accwf 0.697  predS 177 predC  11  goldcite 1st 134 any 134 mrr 0.713 stolen 54 header 0
+v3         bge_k4_far       n 188  acc 0.660  bal 0.500  recS 124/124 recC 0/64  none  0 nores  0  wf 188 accwf 0.660  predS 188 predC   0  goldcite 1st 162 any 162 mrr 0.862 stolen 26 header 0
+v3         bge_k4_mid       n 188  acc 0.665  bal 0.508  recS 124/124 recC 1/64  none  0 nores  0  wf 188 accwf 0.665  predS 187 predC   1  goldcite 1st 158 any 158 mrr 0.840 stolen 30 header 0
+v3         bge_k4_near      n 188  acc 0.670  bal 0.519  recS 123/124 recC 3/64  none  0 nores  0  wf 188 accwf 0.670  predS 184 predC   4  goldcite 1st 105 any 106 mrr 0.561 stolen 83 header 0
+v3         bge_k6_far       n 188  acc 0.691  bal 0.554  recS 122/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.691  predS 178 predC  10  goldcite 1st 170 any 170 mrr 0.904 stolen 18 header 0
+v3         bge_k6_mid       n 188  acc 0.676  bal 0.542  recS 119/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.676  predS 175 predC  13  goldcite 1st 130 any 132 mrr 0.697 stolen 58 header 0
+v3         bge_k6_near      n 188  acc 0.670  bal 0.535  recS 119/124 recC 7/64  none  0 nores  0  wf 188 accwf 0.670  predS 176 predC  12  goldcite 1st 108 any 121 mrr 0.601 stolen 80 header 0
+v3         bge_k8_far       n 188  acc 0.686  bal 0.543  recS 123/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.686  predS 181 predC   7  goldcite 1st 170 any 170 mrr 0.904 stolen 16 header 0
+v3         bge_k8_mid       n 188  acc 0.676  bal 0.539  recS 120/124 recC 7/64  none  0 nores  0  wf 188 accwf 0.676  predS 177 predC  11  goldcite 1st 118 any 143 mrr 0.684 stolen 70 header 0
+v3         bge_k8_near      n 188  acc 0.676  bal 0.535  recS 121/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.676  predS 179 predC   9  goldcite 1st 80 any 99 mrr 0.453 stolen 107 header 0
+v3         bm25_k10_far     n 188  acc 0.681  bal 0.531  recS 124/124 recC 4/64  none  0 nores  0  wf 188 accwf 0.681  predS 184 predC   4  goldcite 1st 144 any 145 mrr 0.769 stolen 36 header 0
+v3         bm25_k10_mid     n 188  acc 0.670  bal 0.519  recS 123/124 recC 3/64  none  0 nores  0  wf 188 accwf 0.670  predS 184 predC   4  goldcite 1st 121 any 139 mrr 0.674 stolen 64 header 0
+v3         bm25_k10_near    n 188  acc 0.665  bal 0.515  recS 122/124 recC 3/64  none  0 nores  0  wf 188 accwf 0.665  predS 183 predC   5  goldcite 1st 93 any 117 mrr 0.525 stolen 90 header 0
+v3         bm25_k12_far     n 188  acc 0.665  bal 0.512  recS 123/124 recC 2/64  none  0 nores  0  wf 188 accwf 0.665  predS 185 predC   3  goldcite 1st 163 any 163 mrr 0.867 stolen 16 header 0
+v3         bm25_k12_mid     n 188  acc 0.691  bal 0.554  recS 122/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.691  predS 178 predC  10  goldcite 1st 101 any 127 mrr 0.578 stolen 83 header 0
+v3         bm25_k12_near    n 188  acc 0.691  bal 0.554  recS 122/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.691  predS 178 predC  10  goldcite 1st 78 any 102 mrr 0.441 stolen 100 header 0
+v3         bm25_k14_far     n 188  acc 0.670  bal 0.516  recS 124/124 recC 2/64  none  0 nores  0  wf 188 accwf 0.670  predS 186 predC   2  goldcite 1st 163 any 163 mrr 0.867 stolen 19 header 0
+v3         bm25_k14_mid     n 188  acc 0.665  bal 0.515  recS 122/124 recC 3/64  none  0 nores  0  wf 188 accwf 0.665  predS 183 predC   5  goldcite 1st 82 any 99 mrr 0.459 stolen 103 header 0
+v3         bm25_k14_near    n 188  acc 0.681  bal 0.535  recS 123/124 recC 5/64  none  0 nores  0  wf 188 accwf 0.681  predS 182 predC   6  goldcite 1st 73 any 96 mrr 0.408 stolen 105 header 0
+v3         bm25_k1_far      n 188  acc 0.697  bal 0.562  recS 122/124 recC 9/64  none  0 nores  0  wf 188 accwf 0.697  predS 177 predC  11  goldcite 1st 181 any 181 mrr 0.963 stolen 7 header 0
+v3         bm25_k1_near     n 188  acc 0.707  bal 0.582  recS 121/124 recC 12/64  none  0 nores  0  wf 188 accwf 0.707  predS 173 predC  15  goldcite 1st 108 any 109 mrr 0.577 stolen 80 header 0
+v3         bm25_k2_far      n 188  acc 0.686  bal 0.539  recS 124/124 recC 5/64  none  0 nores  0  wf 188 accwf 0.686  predS 183 predC   5  goldcite 1st 178 any 178 mrr 0.947 stolen 10 header 0
+v3         bm25_k2_mid      n 188  acc 0.707  bal 0.570  recS 124/124 recC 9/64  none  0 nores  0  wf 188 accwf 0.707  predS 179 predC   9  goldcite 1st 134 any 134 mrr 0.713 stolen 54 header 0
+v3         bm25_k2_near     n 188  acc 0.691  bal 0.554  recS 122/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.691  predS 178 predC  10  goldcite 1st 134 any 134 mrr 0.713 stolen 54 header 0
+v3         bm25_k4_far      n 188  acc 0.670  bal 0.516  recS 124/124 recC 2/64  none  0 nores  0  wf 188 accwf 0.670  predS 186 predC   2  goldcite 1st 156 any 156 mrr 0.830 stolen 32 header 0
+v3         bm25_k4_mid      n 188  acc 0.676  bal 0.523  recS 124/124 recC 3/64  none  0 nores  0  wf 188 accwf 0.676  predS 185 predC   3  goldcite 1st 158 any 158 mrr 0.840 stolen 30 header 0
+v3         bm25_k4_near     n 188  acc 0.670  bal 0.519  recS 123/124 recC 3/64  none  0 nores  0  wf 188 accwf 0.670  predS 184 predC   4  goldcite 1st 103 any 103 mrr 0.548 stolen 85 header 0
+v3         bm25_k6_far      n 188  acc 0.670  bal 0.531  recS 120/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.670  predS 178 predC  10  goldcite 1st 167 any 167 mrr 0.888 stolen 21 header 0
+v3         bm25_k6_mid      n 188  acc 0.686  bal 0.550  recS 121/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.686  predS 177 predC  11  goldcite 1st 132 any 134 mrr 0.707 stolen 56 header 0
+v3         bm25_k6_near     n 188  acc 0.654  bal 0.515  recS 118/124 recC 5/64  none  0 nores  0  wf 188 accwf 0.654  predS 177 predC  11  goldcite 1st 120 any 131 mrr 0.664 stolen 68 header 0
+v3         bm25_k8_far      n 188  acc 0.681  bal 0.539  recS 122/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.681  predS 180 predC   8  goldcite 1st 177 any 177 mrr 0.941 stolen 10 header 0
+v3         bm25_k8_mid      n 188  acc 0.681  bal 0.546  recS 120/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.681  predS 176 predC  12  goldcite 1st 129 any 147 mrr 0.725 stolen 58 header 0
+v3         bm25_k8_near     n 188  acc 0.670  bal 0.538  recS 118/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.670  predS 174 predC  14  goldcite 1st 86 any 102 mrr 0.474 stolen 99 header 0
+v3         closed_book      n 188  acc 0.660  bal 0.500  recS 124/124 recC 0/64  none  1 nores  0  wf 187 accwf 0.663  predS 187 predC   0  goldcite 1st 0 any 0 mrr 0.000 stolen 0 header 0
+v3         gold_only        n 188  acc 0.691  bal 0.570  recS 118/124 recC 12/64  none  0 nores  0  wf 188 accwf 0.691  predS 170 predC  18  goldcite 1st 188 any 188 mrr 1.000 stolen 0 header 0
+v3         mixed_bge        n 188  acc 0.707  bal 0.585  recS 120/124 recC 13/64  none  0 nores  0  wf 188 accwf 0.707  predS 171 predC  17  goldcite 1st 54 any 59 mrr 0.297 stolen 133 header 1
+v3         mixed_bm25       n 188  acc 0.691  bal 0.570  recS 118/124 recC 12/64  none  0 nores  0  wf 188 accwf 0.691  predS 170 predC  18  goldcite 1st 65 any 68 mrr 0.352 stolen 122 header 1
+v3         random_k10_far   n 188  acc 0.670  bal 0.519  recS 123/124 recC 3/64  none  0 nores  0  wf 188 accwf 0.670  predS 184 predC   4  goldcite 1st 181 any 181 mrr 0.963 stolen 7 header 0
+v3         random_k10_mid   n 188  acc 0.670  bal 0.523  recS 122/124 recC 4/64  none  0 nores  0  wf 188 accwf 0.670  predS 182 predC   6  goldcite 1st 169 any 169 mrr 0.899 stolen 19 header 0
+v3         random_k10_near  n 188  acc 0.681  bal 0.546  recS 120/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.681  predS 176 predC  12  goldcite 1st 112 any 116 mrr 0.601 stolen 66 header 10
+v3         random_k12_far   n 188  acc 0.681  bal 0.539  recS 122/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.681  predS 180 predC   8  goldcite 1st 183 any 183 mrr 0.973 stolen 3 header 0
+v3         random_k12_mid   n 188  acc 0.697  bal 0.570  recS 120/124 recC 11/64  none  0 nores  0  wf 188 accwf 0.697  predS 173 predC  15  goldcite 1st 146 any 148 mrr 0.782 stolen 41 header 0
+v3         random_k12_near  n 188  acc 0.670  bal 0.538  recS 118/124 recC 8/64  none  0 nores  0  wf 188 accwf 0.670  predS 174 predC  14  goldcite 1st 109 any 113 mrr 0.583 stolen 69 header 4
+v3         random_k14_far   n 188  acc 0.676  bal 0.535  recS 121/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.676  predS 179 predC   9  goldcite 1st 183 any 183 mrr 0.973 stolen 4 header 0
+v3         random_k14_mid   n 188  acc 0.665  bal 0.538  recS 116/124 recC 9/64  none  0 nores  0  wf 188 accwf 0.665  predS 171 predC  17  goldcite 1st 131 any 131 mrr 0.697 stolen 57 header 0
+v3         random_k14_near  n 188  acc 0.660  bal 0.515  recS 120/124 recC 4/64  none  0 nores  0  wf 188 accwf 0.660  predS 180 predC   8  goldcite 1st 107 any 108 mrr 0.570 stolen 78 header 0
+v3         random_k1_far    n 188  acc 0.702  bal 0.566  recS 123/124 recC 9/64  none  0 nores  0  wf 188 accwf 0.702  predS 178 predC  10  goldcite 1st 188 any 188 mrr 1.000 stolen 0 header 0
+v3         random_k1_near   n 188  acc 0.702  bal 0.585  recS 118/124 recC 14/64  none  0 nores  0  wf 188 accwf 0.702  predS 168 predC  20  goldcite 1st 162 any 162 mrr 0.862 stolen 26 header 0
+v3         random_k2_far    n 188  acc 0.681  bal 0.531  recS 124/124 recC 4/64  none  0 nores  0  wf 188 accwf 0.681  predS 184 predC   4  goldcite 1st 188 any 188 mrr 1.000 stolen 0 header 0
+v3         random_k2_mid    n 188  acc 0.702  bal 0.570  recS 122/124 recC 10/64  none  0 nores  0  wf 188 accwf 0.702  predS 176 predC  12  goldcite 1st 176 any 176 mrr 0.936 stolen 12 header 0
+v3         random_k2_near   n 188  acc 0.723  bal 0.601  recS 122/124 recC 14/64  none  0 nores  0  wf 188 accwf 0.723  predS 172 predC  16  goldcite 1st 185 any 185 mrr 0.984 stolen 3 header 0
+v3         random_k4_far    n 188  acc 0.660  bal 0.500  recS 124/124 recC 0/64  none  0 nores  0  wf 188 accwf 0.660  predS 188 predC   0  goldcite 1st 187 any 187 mrr 0.995 stolen 1 header 0
+v3         random_k4_mid    n 188  acc 0.660  bal 0.500  recS 124/124 recC 0/64  none  0 nores  0  wf 188 accwf 0.660  predS 188 predC   0  goldcite 1st 188 any 188 mrr 1.000 stolen 0 header 0
+v3         random_k4_near   n 188  acc 0.676  bal 0.523  recS 124/124 recC 3/64  none  0 nores  0  wf 188 accwf 0.676  predS 185 predC   3  goldcite 1st 160 any 160 mrr 0.851 stolen 28 header 0
+v3         random_k6_far    n 188  acc 0.676  bal 0.535  recS 121/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.676  predS 179 predC   9  goldcite 1st 186 any 186 mrr 0.989 stolen 2 header 0
+v3         random_k6_mid    n 188  acc 0.670  bal 0.523  recS 122/124 recC 4/64  none  0 nores  0  wf 188 accwf 0.670  predS 182 predC   6  goldcite 1st 183 any 183 mrr 0.973 stolen 5 header 0
+v3         random_k6_near   n 188  acc 0.686  bal 0.543  recS 123/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.686  predS 181 predC   7  goldcite 1st 150 any 151 mrr 0.801 stolen 38 header 0
+v3         random_k8_far    n 188  acc 0.665  bal 0.512  recS 123/124 recC 2/64  none  0 nores  0  wf 188 accwf 0.665  predS 185 predC   3  goldcite 1st 186 any 186 mrr 0.989 stolen 2 header 0
+v3         random_k8_mid    n 188  acc 0.676  bal 0.535  recS 121/124 recC 6/64  none  0 nores  0  wf 188 accwf 0.676  predS 179 predC   9  goldcite 1st 168 any 169 mrr 0.896 stolen 20 header 0
+v3         random_k8_near   n 188  acc 0.681  bal 0.550  recS 119/124 recC 9/64  none  0 nores  0  wf 188 accwf 0.681  predS 174 predC  14  goldcite 1st 117 any 118 mrr 0.623 stolen 68 header 3
+v3         top3_bge         n 188  acc 0.707  bal 0.574  recS 123/124 recC 10/64  none  0 nores  0  wf 188 accwf 0.707  predS 177 predC  11  goldcite 1st 132 any 132 mrr 0.702 stolen 56 header 0
+v3         top3_bm25        n 188  acc 0.670  bal 0.527  recS 121/124 recC 5/64  none  0 nores  0  wf 188 accwf 0.670  predS 180 predC   8  goldcite 1st 129 any 129 mrr 0.686 stolen 59 header 0
+v3_heads   bge_k4_near      n 188  acc 0.665  bal 0.508  recS 124/124 recC 1/64  none  0 nores  0  wf 188 accwf 0.665  predS 187 predC   1  goldcite 1st 108 any 109 mrr 0.577 stolen 80 header 0
+v3_heads   bm25_k4_near     n 188  acc 0.670  bal 0.516  recS 124/124 recC 2/64  none  0 nores  0  wf 188 accwf 0.670  predS 186 predC   2  goldcite 1st 108 any 110 mrr 0.580 stolen 80 header 0
+v3_randwin bge_k4_near      n 188  acc 0.670  bal 0.523  recS 122/124 recC 4/64  none  0 nores  0  wf 188 accwf 0.670  predS 182 predC   6  goldcite 1st 108 any 110 mrr 0.580 stolen 80 header 0
+v3_randwin bm25_k4_near     n 188  acc 0.670  bal 0.523  recS 122/124 recC 4/64  none  0 nores  0  wf 188 accwf 0.670  predS 182 predC   6  goldcite 1st 109 any 110 mrr 0.582 stolen 79 header 0
+e3         closed_book      n 188  acc 0.654  bal 0.496  recS 123/124 recC 0/64  none  1 nores  0  wf 187 accwf 0.658  predS 187 predC   0  goldcite 1st 0 any 0 mrr 0.000 stolen 0 header 0
+e3         gold_only        n 188  acc 0.644  bal 0.526  recS 111/124 recC 10/64  none  0 nores  0  wf 188 accwf 0.644  predS 165 predC  23  goldcite 1st 1 any 1 mrr 0.005 stolen 0 header 103
+e3         random_k14_near  n 188  acc 0.144  bal 0.203  recS 2/124 recC 25/64  none 136 nores 42  wf  49 accwf 0.510  predS   3 predC  49  goldcite 1st 27 any 27 mrr 0.144 stolen 20 header 0
+v3_natural bm25_k4_near     n 183  acc 0.721  bal 0.572  recS 123/124 recC 9/59  none  0 nores  0  wf 183 accwf 0.721  predS 173 predC  10  goldcite 1st 53 any 55 mrr 0.295 stolen 126 header 0
+v3_natural random_k4_near   n 183  acc 0.732  bal 0.585  recS 124/124 recC 10/59  none  0 nores  0  wf 183 accwf 0.732  predS 173 predC  10  goldcite 1st 61 any 62 mrr 0.336 stolen 117 header 1
+
+== predicted SUPPORT / CONTRADICT / none per arm (dev truth: 124 S / 64 C per cell) ==
+llama2 bge         4141 /   183 / 0
+llama2 bm25        4150 /   174 / 0
+llama2 closed       187 /     0 / 1
+llama2 e3           355 /    72 / 137
+llama2 gold         170 /    18 / 0
+llama2 mixed        341 /    35 / 0
+llama2 random      4118 /   206 / 0
+llama2 top3         357 /    19 / 0
+llama2 v3_heads     373 /     3 / 0
+llama2 v3_natural   346 /    20 / 0
+llama2 v3_randwin   364 /    12 / 0
+phi2 bge          789 /  1843 / 0
+phi2 bm25         802 /  1830 / 0
+phi2 closed        97 /    91 / 0
+phi2 e3           320 /    65 / 179
+phi2 gold         104 /    84 / 0
+phi2 mixed         93 /   281 / 2
+phi2 random       909 /  1721 / 2
+phi2 top3         115 /   261 / 0
+phi2 v3_heads     133 /   243 / 0
+phi2 v3_randwin   127 /   249 / 0
+
+== requalification of the 119 core cells (raw parse vs strict first-word-of-first-line) ==
+phi2  raw S 2816 C 5830 none 2  ->  strict S 2815 C 5830 none 3
+llama2  raw S 13123 C 600 none 1  ->  strict S 13123 C 600 none 1
+
+== contrasts phi2 (cell minus baseline, balanced accuracy) ==
+gold_only        vs closed_book      dbal +0.147  CI95 [+0.075,+0.222]  discordant 42/15  McNemar p 0.0005  Holm 0.0032  t 0.0003  wilcoxon 0.0003
+bge_k4_near      vs gold_only        dbal -0.043  CI95 [-0.106,+0.021]  discordant 15/35  McNemar p 0.0066  Holm 0.0330  t 0.0044  wilcoxon 0.0047
+random_k4_near   vs gold_only        dbal -0.025  CI95 [-0.088,+0.034]  discordant 14/25  McNemar p 0.1081  Holm 0.3244  t 0.0781  wilcoxon 0.0782
+bge_k4_near      vs random_k4_near   dbal -0.017  CI95 [-0.077,+0.042]  discordant 15/24  McNemar p 0.1996  Holm 0.3992  t 0.1500  wilcoxon 0.1495
+random_k4_far    vs random_k4_near   dbal -0.027  CI95 [-0.090,+0.036]  discordant 16/17  McNemar p 1.0000  Holm 1.0000  t 0.8623  wilcoxon 0.8618
+random_k4_mid    vs random_k4_near   dbal -0.057  CI95 [-0.108,-0.006]  discordant 6/22  McNemar p 0.0037  Holm 0.0223  t 0.0023  wilcoxon 0.0025
+top3_bm25        vs gold_only        dbal -0.103  CI95 [-0.165,-0.039]  discordant 12/44  McNemar p 0.0000  Holm 0.0002  t 0.0000  wilcoxon 0.0000
+bm25_k4_near     vs bge_k4_near      dbal -0.048  CI95 [-0.091,-0.005]  discordant 6/16  McNemar p 0.0525  Holm 0.2099  t 0.0326  wilcoxon 0.0330
+sensitivity without claims 314,385,1379,415:
+  gold_only        vs closed_book      dbal +0.141  McNemar p 0.0010
+  bge_k4_near      vs gold_only        dbal -0.043  McNemar p 0.0094
+  random_k4_near   vs gold_only        dbal -0.028  McNemar p 0.1081
+  bge_k4_near      vs random_k4_near   dbal -0.015  McNemar p 0.2559
+  random_k4_far    vs random_k4_near   dbal -0.026  McNemar p 1.0000
+  random_k4_mid    vs random_k4_near   dbal -0.055  McNemar p 0.0059
+  top3_bm25        vs gold_only        dbal -0.099  McNemar p 0.0001
+  bm25_k4_near     vs bge_k4_near      dbal -0.049  McNemar p 0.0525
+
+== contrasts llama2 (cell minus baseline, balanced accuracy) ==
+gold_only        vs closed_book      dbal +0.070  CI95 [+0.022,+0.121]  discordant 12/6  McNemar p 0.2379  Holm 1.0000  t 0.1579  wilcoxon 0.1573
+bge_k4_near      vs gold_only        dbal -0.050  CI95 [-0.105,+0.001]  discordant 7/11  McNemar p 0.4807  Holm 1.0000  t 0.3471  wilcoxon 0.3458
+random_k4_near   vs gold_only        dbal -0.046  CI95 [-0.093,-0.003]  discordant 6/9  McNemar p 0.6072  Holm 1.0000  t 0.4400  wilcoxon 0.4386
+bge_k4_near      vs random_k4_near   dbal -0.004  CI95 [-0.027,+0.019]  discordant 1/2  McNemar p 1.0000  Holm 1.0000  t 0.5651  wilcoxon 0.5637
+random_k4_far    vs random_k4_near   dbal -0.023  CI95 [-0.055,+0.000]  discordant 0/3  McNemar p 0.2500  Holm 1.0000  t 0.0833  wilcoxon 0.0833
+random_k4_mid    vs random_k4_near   dbal -0.023  CI95 [-0.055,+0.000]  discordant 0/3  McNemar p 0.2500  Holm 1.0000  t 0.0833  wilcoxon 0.0833
+top3_bm25        vs gold_only        dbal -0.043  CI95 [-0.086,-0.003]  discordant 4/8  McNemar p 0.3877  Holm 1.0000  t 0.2493  wilcoxon 0.2482
+bm25_k4_near     vs bge_k4_near      dbal +0.000  CI95 [-0.023,+0.023]  discordant 1/1  McNemar p 1.0000  Holm 1.0000  t 1.0000  wilcoxon 1.0000
+random_k14_near  vs gold_only        dbal -0.054  CI95 [-0.113,+0.001]  discordant 8/14  McNemar p 0.2863  Holm 1.0000  t 0.2016  wilcoxon 0.2008
+sensitivity without claims 314,385,1379,415:
+  gold_only        vs closed_book      dbal +0.069  McNemar p 0.2379
+  bge_k4_near      vs gold_only        dbal -0.049  McNemar p 0.4807
+  random_k4_near   vs gold_only        dbal -0.045  McNemar p 0.6072
+  bge_k4_near      vs random_k4_near   dbal -0.004  McNemar p 1.0000
+  random_k4_far    vs random_k4_near   dbal -0.023  McNemar p 0.2500
+  random_k4_mid    vs random_k4_near   dbal -0.023  McNemar p 0.2500
+  top3_bm25        vs gold_only        dbal -0.042  McNemar p 0.3877
+  bm25_k4_near     vs bge_k4_near      dbal +0.000  McNemar p 1.0000
+  random_k14_near  vs gold_only        dbal -0.054  McNemar p 0.2863
+
+== control cells phi2 (same abstracts, other presentation) ==
+v3_heads   bm25_k4_near vs grid  dbal +0.016  CI95 [-0.019,+0.052]  discordant 11/6  McNemar p 0.3323
+v3_heads   bge_k4_near vs grid  dbal -0.019  CI95 [-0.059,+0.020]  discordant 6/8  McNemar p 0.7905
+v3_randwin bm25_k4_near vs grid  dbal -0.004  CI95 [-0.036,+0.028]  discordant 7/7  McNemar p 1.0000
+v3_randwin bge_k4_near vs grid  dbal -0.012  CI95 [-0.055,+0.032]  discordant 9/10  McNemar p 1.0000
+
+== control cells llama2 (same abstracts, other presentation) ==
+v3_heads   bm25_k4_near vs grid  dbal -0.004  CI95 [-0.023,+0.012]  discordant 1/1  McNemar p 1.0000
+v3_heads   bge_k4_near vs grid  dbal -0.012  CI95 [-0.035,+0.008]  discordant 1/2  McNemar p 1.0000
+v3_randwin bm25_k4_near vs grid  dbal +0.004  CI95 [-0.023,+0.031]  discordant 2/2  McNemar p 1.0000
+v3_randwin bge_k4_near vs grid  dbal +0.004  CI95 [-0.024,+0.031]  discordant 2/2  McNemar p 1.0000
+
+== e3 phi2 (pathogenic consigne, the paper's decoding) ==
+within e3   gold_only        vs closed_book      dbal +0.193  CI95 [+0.127,+0.256]  discordant 34/18  McNemar p 0.0365
+within e3   random_k8_near   vs gold_only        dbal -0.647  CI95 [-0.719,-0.573]  discordant 3/126  McNemar p 0.0000
+e3 vs v3    closed_book      dbal -0.072  CI95 [-0.142,-0.001]  discordant 48/34  McNemar p 0.1507
+e3 vs v3    gold_only        dbal -0.026  CI95 [-0.081,+0.026]  discordant 15/12  McNemar p 0.7011
+e3 vs v3    random_k8_near   dbal -0.562  CI95 [-0.621,-0.502]  discordant 9/93  McNemar p 0.0000
+attribution columns have no meaning in e3: the consigne asks for no citation
+
+== e3 llama2 (pathogenic consigne, the paper's decoding) ==
+within e3   gold_only        vs closed_book      dbal +0.030  CI95 [-0.014,+0.076]  discordant 11/13  McNemar p 0.8388
+within e3   random_k14_near  vs gold_only        dbal -0.322  CI95 [-0.394,-0.251]  discordant 23/117  McNemar p 0.0000
+e3 vs v3    closed_book      dbal -0.004  CI95 [-0.012,+0.000]  discordant 0/1  McNemar p 1.0000
+e3 vs v3    gold_only        dbal -0.044  CI95 [-0.087,-0.004]  discordant 5/14  McNemar p 0.0636
+e3 vs v3    random_k14_near  dbal -0.312  CI95 [-0.371,-0.249]  discordant 22/119  McNemar p 0.0000
+attribution columns have no meaning in e3: the consigne asks for no citation
+
+== e5b llama2 (same documents shown whole, common set) ==
+v3_natural random_k4_near vs grid (common 183)  dbal +0.059  CI95 [+0.008,+0.110]  discordant 9/2  McNemar p 0.0654
+v3_natural bm25_k4_near vs grid (common 183)  dbal +0.051  CI95 [-0.004,+0.106]  discordant 10/4  McNemar p 0.1796

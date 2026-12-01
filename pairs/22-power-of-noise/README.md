@@ -1,8 +1,47 @@
-# Paper title
+# 22 — The Power of Noise (Cuconasu et al., SIGIR 2024)
 
-Pair: first names. Method: one sentence. How to run, in at most 10 lines:
+Pair: Julie & Moustapha. Does random noise in a RAG prompt really help generation?
+We reproduce the paper's reader experiments on NQ-open (Llama-2-7b-chat, 4-bit, a
+500-question sample), then re-ask its three questions on SciFact claim verification
+with the format artefacts removed (188 labelled claims, Phi-2 and Llama-2-7b-chat,
+26,122 frozen generations).
+
+## Run
 
 ```
-python pairs/<our folder>/method.py
-python testbed.py score pairs/<our folder>/runs --method "<method>" --pair <our folder> --against <closest baseline>
+pip install -r requirements.txt
+python p2/method.py             # rebuilds + verifies the frozen pipeline, byte-identical or it stops (CPU; needs the testbed's data/scifact in place)
+python p2/method.py --score     # re-parses the 26,122 generations -> p2/score_report.txt
+python p2/method.py --figures   # rebuilds p2/figures/ from p2/scatter_claims.csv
+jupyter notebook reproduce.ipynb  # the NQ reproduction (CUDA GPU, HF token in .env, ~2.2 GB from the authors' Drive)
 ```
+
+## Numbers
+
+Retrieval (our passage index, 24,917 windows of <= 100 words): BM25 nDCG@10 0.691
+(bank 0.676, p = 0.07) ; BGE-small 0.723 (bank 0.710). No testbed row and no
+results.json: generation paper, per the bank's rule — our numbers live here.
+
+Reproduction (NQ-open, accuracy %, 500 questions, same decoding as the paper):
+closed book 10.6 ; gold only 57.0 ; gold + 4 random 51.0 ; gold + 4 distractors 36.8.
+18 of the paper's 19 values fall inside our 95% CIs; the exception
+(BM25 ret4 + rand10, -4.1 pp) is examined in the notebook.
+
+SciFact transfer (balanced accuracy, 188 claims, pre-declared contrasts):
+- the evidence helps: closed-book 0.619 -> gold-only 0.765 (Phi-2; McNemar
+  p = 0.0005, Holm 0.0032) ; Llama-2 0.500 -> 0.570
+- no significant gain from noise anywhere: 0/46 noisy cells above gold-only on
+  Phi-2 (on Llama-2, 7/73 edge above by <= 0.031, none survives a test); at
+  k = 14 (Llama-2) the CI [-0.113, +0.001] excludes a gain of the paper's size
+  (+0.022)
+- under the paper's own instruction (E3) the noisy cell collapses to 0.092
+  (Phi-2; 159/188 unparseable outputs)
+- positions replicate on Phi-2: mid is the worst slot in 11/12 (arm, k) triples
+  (mid vs near, Holm 0.022); near vs far is ns
+
+## Files
+
+`p2/` (one-file method, frozen runs and draws, the 26,122 raw generations,
+`score_report.txt`, `scatter_claims.csv`, `figures/`) ; `reproduce.ipynb` (the NQ
+reproduction) ; `demo.md` (the three demo queries + fallback recording) ;
+`additional-documents/Protocols.md` (the protocol as submitted).

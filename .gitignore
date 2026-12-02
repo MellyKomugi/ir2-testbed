@@ -12,3 +12,4 @@ pairs/22-power-of-noise/data/*
 !pairs/22-power-of-noise/data/authors_prompts/
 
 pairs/22-power-of-noise/outputs/nq/prompts
+pairs/22-power-of-noise/outputs/nq_unfiltered/prompts

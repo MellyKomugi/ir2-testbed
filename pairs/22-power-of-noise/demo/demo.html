@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pair 22 — The Power of Noise on SciFact — demo</title>
+<style>
+/* The colours of the Université Paris-Saclay presentation template (its theme1.xml and slide masters),
+   used as in the deck: the house colour carries the structure, never the data.
+   In the data, colour carries three meanings and no other: green = right verdict, red = wrong verdict,
+   amber = the evidence. */
+:root{
+  --saclay:#741C4C;                     /* accent 1: the band, the answer band, buttons, the frame of the paper's method */
+  --saclay-dark:#5A153B;                /* accent 3: the left of the bottom strip */
+  --saclay-mid:#AC7C94;                 /* accent 2: the middle of the bottom strip */
+  --rule:#C9B8C1;                       /* accent 4: borders */
+  --pale:#D9CBD2;                       /* accent 6: soft lines, small text on the band */
+  --wash:#F7F3F5; --paper:#F7F3F5;      /* light 2: the page behind the cards */
+  --card:#FFFFFF;
+  --ink:#203138; --soft:#4A3A42; --faint:#66747B;      /* dark 1, dark 2, and the template's grey for notes */
+  --ok:#15693F; --no:#D0021B;           /* the red is ours: the template has none, and it has to stay far from the house colour */
+  --gold:#A8700C; --gold-ink:#6F4700; --gold-tint:#FBEECB; --gold-line:#E0B050;
+  --hair:max(1px,.07rem);               /* hairlines grow with the screen */
+  --frame:max(2px,.13rem);              /* the frame of the paper's method stays twice a hairline, on a small projector too */
+  --rail:7.6rem;                        /* the column that numbers the steps */
+  --sans:Arial,"Helvetica Neue",Helvetica,"Liberation Sans",sans-serif;      /* the template's typeface, a system font: nothing to load */
+  --mono:Menlo,Consolas,"Courier New",monospace;
+}
+*{box-sizing:border-box; margin:0}
+/* type scales with the window, on both sides: the page always fits, whatever the size or the zoom.
+   The third term gives a 16:10 laptop screen as much room, in lines and columns, as 16:9 and 4:3 get. */
+html{font-size:clamp(7px,min(1.42vw,2.22vh,.667vw + 1.041vh),26px)}
+html,body{height:100%}
+body{background:var(--paper); color:var(--ink); font:1rem/1.4 var(--sans); overflow:hidden}
+button{font:inherit; color:inherit; cursor:pointer}
+[hidden]{display:none !important}
+.nb{white-space:nowrap}
+#app{height:100vh; display:flex; flex-direction:column; -webkit-user-select:none; user-select:none}
+.kick{font-size:.66rem; letter-spacing:.11em; text-transform:uppercase; color:var(--saclay)}
+
+/* header: the template's title band; the three cases of the protocol are its tabs */
+header{flex:0 0 auto; background:var(--saclay); color:#fff; display:flex; align-items:center; gap:.7rem; padding:.42rem 1.2rem .4rem}
+header .hd{flex:1; min-width:0}
+header .kick{display:block; color:var(--pale)}
+header .where{display:block; font-size:1.14rem; font-weight:700; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+header button{background:transparent; border:var(--hair) solid rgba(255,255,255,.5); color:#fff; border-radius:.35rem; padding:.08rem .7rem; font-size:.95rem; font-weight:700}
+header button:hover{border-color:#fff}
+#cases{display:flex; gap:.3rem}
+#cases button.on, #readerseg button.on{background:#fff; color:var(--saclay); border-color:#fff}
+header .rlab{font-size:.66rem; letter-spacing:.11em; text-transform:uppercase; color:var(--pale); margin-left:.6rem}
+#readerseg{display:inline-flex; border:var(--hair) solid rgba(255,255,255,.5); border-radius:.35rem; overflow:hidden}
+#readerseg button{border:0; border-radius:0; font-size:.9rem; padding:.08rem .6rem}
+#timer{font-variant-numeric:tabular-nums; min-width:4.2em; text-align:center; font-size:1rem; margin-left:.6rem}
+#timer.warn{background:var(--gold-line); color:var(--ink); border-color:var(--gold-line)}
+#timer.late{background:#fff; color:var(--no); border-color:#fff}      /* red would sink into the band: white button, red digits */
+#timer.paused{border-style:dashed; opacity:.6}
+
+/* the rail: every row of the screen is one step of the process, numbered on the left */
+.rl{display:flex; gap:.4rem; align-items:flex-start; min-width:0}
+.rl .n{flex:0 0 1.3rem; height:1.3rem; border-radius:50%; background:var(--saclay); color:#fff; display:flex; align-items:center; justify-content:center; font-size:.8rem; font-weight:700; line-height:1}
+.rl .n.dot{background:var(--gold); border-radius:.2rem; flex-basis:.8rem; height:.8rem; margin:.22rem .25rem 0}
+.rl .n.ring{background:transparent; border:.15rem solid var(--soft); flex-basis:.8rem; height:.8rem; margin:.22rem .25rem 0}
+.rl .w{flex:1; min-width:0}
+.rl .w b{display:block; font-size:.86rem; line-height:1.22}
+.rl .w small{display:block; font-size:.72rem; line-height:1.22; color:var(--soft)}
+
+/* step 1: the claim, its label, and the annotated evidence, shown once */
+#claim{flex:0 0 auto; background:var(--card); border-bottom:var(--hair) solid var(--rule); padding:.5rem 1.2rem; display:grid; grid-template-columns:var(--rail) minmax(0,1fr); column-gap:.8rem; row-gap:.3rem; align-items:start}
+.cbody{display:flex; gap:.9rem; align-items:flex-start; min-width:0}
+#claimtext{flex:1; min-width:0; font-size:1.5rem; font-weight:700; line-height:1.2}
+#claimtext.long{font-size:1.2rem}
+.truth{flex:0 0 auto; background:var(--ink); color:#fff; border-radius:.3rem; padding:.05rem .6rem; font-weight:700; font-size:1.05rem; white-space:nowrap; margin-top:.12rem}
+#evid{background:var(--gold-tint); color:#3d2a00; border-left:.25rem solid var(--gold); border-radius:.2rem; padding:.14rem .55rem; cursor:pointer; min-width:0}
+#evtxt{font-size:1.08rem; line-height:1.3; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden}
+#oppc{font-size:1.02rem; line-height:1.3; color:var(--soft); cursor:pointer; min-width:0}
+#oppc b{color:var(--ink)}
+
+/* steps 2 to 5: the contexts side by side; every row lines up across them */
+#stage{flex:1; min-height:0; display:grid; grid-template-columns:var(--rail) repeat(var(--lanes,2),minmax(0,1fr)); grid-template-rows:auto auto minmax(0,1fr) auto auto auto; column-gap:.8rem; padding:.5rem 1.2rem .55rem}
+.c1{grid-column:1} .c2{grid-column:2} .c3{grid-column:3} .c4{grid-column:4}
+.r1{grid-row:1} .r2{grid-row:2} .r3{grid-row:3} .r4{grid-row:4} .r5{grid-row:5} .r6{grid-row:6}
+.lanebg{grid-row:1 / 7; background:var(--card); border:var(--hair) solid var(--rule); border-radius:.6rem}
+.lanebg.paper{border:var(--frame) solid var(--saclay)}               /* the paper's method, framed like the deck's "this paper" box */
+.lc{min-width:0; padding:.25rem .85rem}
+.lc.r1{padding-top:.6rem}
+.rc{padding:.3rem 0}
+.rc.r1{grid-row:1 / 4; padding-top:.6rem}
+h2.lc{font-weight:400}
+h2 .kick{display:block}
+h2 .sub{display:block; font-size:1.02rem; font-weight:700; line-height:1.25; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+
+.chips{display:flex; gap:.3rem; flex-wrap:wrap; align-items:center; align-content:flex-start}
+.chips .tail{display:inline-flex; gap:.3rem; align-items:center}      /* the last document never leaves the claim */
+.chip{border:.1rem solid var(--rule); background:var(--card); border-radius:.35rem; padding:.05rem .5rem; font-size:.92rem; white-space:nowrap; color:var(--soft)}
+.chip b{color:var(--ink)}
+.chip.dark{background:var(--saclay); border-color:var(--saclay); color:#fff}        /* the frame of the prompt, as in the deck's diagram */
+span.chip{cursor:default}
+.chip.k-proof{background:var(--gold-tint); border-color:var(--gold); color:var(--gold-ink); font-weight:700}
+.chip.k-proof b{color:var(--gold-ink)}
+.chip.k-abs{border:.1rem dashed var(--gold); color:var(--gold-ink)}
+.chip.k-ret,.chip.k-dis{border-color:var(--soft); color:var(--ink)}
+.chip.k-rnd{border:.1rem dashed var(--faint); color:var(--faint); padding:.05rem .2rem; font-size:.84rem}
+.rnds{display:inline-flex; flex-wrap:wrap; gap:.16rem; align-items:center}            /* the random documents, as one group */
+.rnds .rn{font-size:.88rem; color:var(--faint); margin:0 .15rem 0 .1rem}
+#instr{display:inline-block; margin-top:.25rem; font-size:.84rem; padding:.03rem .45rem}
+
+/* what matters in the context, then the line down to the answer */
+.kw{display:flex; flex-direction:column; min-height:0; overflow:hidden}
+.proof{flex:0 1 auto; min-height:0; overflow:hidden; font-size:1.08rem; line-height:1.32; border-left:.25rem solid var(--rule); padding:.05rem 0 .05rem .6rem; cursor:pointer}
+.proof .lab{display:block; font-size:.84rem; font-weight:700; color:var(--soft); margin-bottom:.1rem}
+.proof .lab b{color:var(--ink)}
+.proof .txt{display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:9; overflow:hidden}
+.proof.has{border-left-color:var(--gold)}
+.proof.has .txt{background:var(--gold-tint); color:#3d2a00; padding:.05rem .3rem; border-radius:.2rem}
+.proof.lacks{border-left:.25rem dashed var(--gold)}
+.proof.none{cursor:default; color:var(--soft)}
+.flow{flex:1 1 .6rem; min-height:.6rem; margin:.3rem 0 0 1.4rem; border-left:var(--frame) solid var(--rule)}
+.ans{position:relative; padding-top:.6rem}
+.ans::before{content:""; position:absolute; top:0; left:calc(.85rem + 1.4rem + var(--frame) / 2 - .38rem); border:.38rem solid transparent; border-bottom:0; border-top:.5rem solid var(--rule)}
+
+/* verdicts: right is a solid green badge, wrong a hollow red one, so they differ without colour too */
+.v{display:flex; flex-direction:column; align-items:flex-start; gap:.14rem; cursor:pointer}
+.badge{font-weight:700; white-space:nowrap; border-radius:.35rem}
+.mk{width:.82em; height:.82em; margin-left:.3em; vertical-align:-.07em}
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}      /* read by a screen reader, and by the tests */
+.ok .badge{background:var(--ok); color:#fff; box-shadow:inset 0 0 0 .15rem var(--ok)}
+.ko .badge{background:var(--card); color:var(--no); box-shadow:inset 0 0 0 .15rem var(--no)}
+.v .badge{font-size:1.42rem; padding:.05rem .6rem}
+.v .cite{font-size:.95rem; line-height:1.2; color:var(--soft); white-space:nowrap}
+.v .cite b{color:var(--ink)}
+.opp{display:flex; align-items:center; gap:.5rem; min-width:0}
+.opp .badge{flex:0 0 auto; font-size:1rem; padding:.02rem .45rem}
+.opp .same{min-width:0; font-size:.92rem; line-height:1.15; color:var(--soft)}
+.opp .same b{color:var(--ink)}
+.tot b{font-size:1.3rem}
+.tot small{font-size:.9rem; color:var(--soft); margin-left:.5rem}
+.lc.r5, .lc.r6{border-top:var(--hair) solid var(--rule); margin:0 .85rem; padding-left:0; padding-right:0}
+.lc.r6{padding-bottom:.45rem}
+
+/* the caption: the deck's answer band, in the house colour */
+#caption{flex:0 0 auto; margin:0 1.2rem .55rem; background:var(--saclay); color:#fff; border:var(--frame) solid var(--saclay); border-radius:.6rem; padding:.45rem 1rem .5rem; min-height:4.5rem}
+#cap{font-size:1.2rem; line-height:1.3}
+#stat{font-size:.95rem; color:var(--pale); margin-top:.2rem}
+/* the template's three-colour strip, in its proportions */
+#strip{flex:0 0 auto; display:flex; height:.3rem}
+#strip i:nth-child(1){flex:0 0 32%; background:var(--saclay-dark)}
+#strip i:nth-child(2){flex:0 0 44%; background:var(--saclay-mid)}
+#strip i:nth-child(3){flex:1; background:var(--saclay)}
+
+/* overlays */
+.overlay{position:fixed; inset:0; background:rgba(32,49,56,.5); display:flex; align-items:center; justify-content:center; z-index:20}
+.sheet{background:var(--card); border-radius:.7rem; padding:1.2rem 1.5rem; width:min(92vw,60rem); max-height:88vh; overflow:auto; box-shadow:0 1rem 3rem rgba(0,0,0,.3); -webkit-user-select:text; user-select:text}
+.sheet h3{font-size:1.35rem; margin-bottom:.3rem; color:var(--saclay)}
+.sheet .sub{font-size:1rem; color:var(--soft); margin-bottom:.7rem}
+#wq{width:100%; font:inherit; font-size:1.25rem; padding:.45rem .8rem; border:.13rem solid var(--saclay); border-radius:.5rem; background:var(--card); color:var(--ink)}
+#wq:focus{outline:none; box-shadow:0 0 0 .16rem rgba(116,28,76,.22)}      /* the focus ring, in the house colour */
+button:focus-visible{outline:.12rem solid var(--saclay); outline-offset:.08rem}
+#wbtns{display:flex; gap:.5rem; margin:.55rem 0; flex-wrap:wrap; align-items:center}
+#wbtns button{border:var(--hair) solid var(--rule); background:var(--wash); border-radius:.4rem; padding:.15rem .7rem; font-size:.95rem; font-weight:700}
+#topics{display:flex; gap:.35rem; flex-wrap:wrap; align-items:center; margin:.1rem 0 .55rem; font-size:.92rem; color:var(--soft)}
+#topics button{border:var(--hair) solid var(--rule); background:var(--card); border-radius:999px; padding:.03rem .65rem; font-size:.92rem}
+#topics button:hover{border-color:var(--saclay)}
+#hits{display:flex; flex-direction:column; gap:.3rem}
+.hit{display:flex; gap:.7rem; align-items:baseline; text-align:left; border:var(--hair) solid var(--rule); border-radius:.45rem; background:var(--card); padding:.28rem .7rem; font-size:1.02rem}
+.hit > span:nth-child(2){overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0}
+.hit:hover,.hit:focus{border-color:var(--saclay); background:var(--wash); outline:none}
+.hit .id{font-size:.82rem; font-weight:700; color:var(--soft); min-width:5rem}
+.hit .tag{margin-left:auto; font-size:.8rem; font-weight:700; color:var(--soft); white-space:nowrap}
+.hit.off{cursor:default; color:var(--faint); border-style:dashed}
+.note{font-size:.92rem; color:var(--soft)}
+#dbody{font-size:1.12rem; line-height:1.5}
+#dbody .s{padding:0 .1rem}
+#dbody .s.ev{background:var(--gold-tint); color:#3d2a00; border-radius:.2rem}
+#dbody.rawout{font-family:var(--mono); font-size:1rem; white-space:pre-wrap; word-break:break-word}
+#dmeta{font-size:.88rem; color:var(--soft); margin-top:.8rem}
+#fatal{padding:3rem; font-size:1.2rem}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="hd"><span class="kick">Pair 22 · The Power of Noise · live demo</span><span class="where" id="where"></span></div>
+    <nav id="cases">
+      <button data-case="0" title="key 1 or H">Hero</button>
+      <button data-case="1" title="key 2 or F">Failure</button>
+      <button data-case="2" title="key 3 or W">Wildcard</button>
+    </nav>
+    <span class="rlab">reader</span>
+    <span id="readerseg"><button data-m="phi2" title="key L">Phi-2</button><button data-m="llama2" title="key L">Llama-2</button></span>
+    <button id="timer" title="T: start / pause · double-click: reset">10:00</button>
+  </header>
+
+  <section id="claim">
+    <div class="rl" id="rail1"></div>
+    <div class="cbody"><div id="claimtext"></div><span class="truth" id="truth"></span></div>
+    <div class="rl" id="railev"></div>
+    <div id="evid" title="click: the whole passage"><span id="evtxt"></span></div>
+    <div class="rl" id="railop"></div>
+    <div id="oppc" title="click: show that claim"></div>
+  </section>
+
+  <main id="stage"></main>
+
+  <footer id="caption">
+    <div id="cap"></div>
+    <div id="stat"></div>
+  </footer>
+  <div id="strip"><i></i><i></i><i></i></div>
+</div>
+
+<div class="overlay" id="pick" hidden>
+  <div class="sheet">
+    <h3>Wildcard — any of the 188 labelled claims</h3>
+    <p class="sub">Name a topic. Every claim here has every context precomputed; nothing runs live.</p>
+    <input id="wq" placeholder="a topic, or a few words of a claim" autocomplete="off" spellcheck="false">
+    <div id="wbtns">
+      <button id="wrand">random claim</button>
+      <button id="wpairs">opposite-claim pairs</button>
+    </div>
+    <div id="topics"></div>
+    <div id="hits"></div>
+    <p class="note" id="wnote" style="margin-top:.6rem">Why these 188? A verdict needs a ground truth: they are the SciFact test claims that carry a SUPPORT or CONTRADICT label. A claim typed freely would have no label to score against.</p>
+  </div>
+</div>
+
+<div class="overlay" id="detail" hidden>
+  <div class="sheet">
+    <h3 id="dtitle"></h3>
+    <div id="dbody"></div>
+    <p id="dmeta"></p>
+  </div>
+</div>
+
+<script src="demo_data.js"></script>
+<script>
+"use strict";
+if (!window.DEMO){
+  document.body.innerHTML = '<div id="fatal"><b>demo_data.js did not load.</b><br>Open demo.html from its own folder (demo_data.js sits next to it), or open demo_standalone.html.</div>';
+  throw new Error("no data");
+}
+const D = window.DEMO;
+const $ = id => document.getElementById(id);
+const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+const nb = html => html.replace(/Phi-2|Llama-2(?:-chat)?|[Tt]op-3|p-values?|p (?:&lt;|=) 0\.\d+/g, w => `<span class="nb">${w}</span>`);   // no line break inside a name or a p-value
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+const MODELS = {phi2:"Phi-2", llama2:"Llama-2"};
+/* the tick and the cross are drawn, not typed: the same marks on every machine, whatever fonts it has */
+const svg = d => `<svg class="mk" viewBox="0 0 16 16" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const mark = right => right ? svg("M2.6 8.7l3.5 3.5L13.4 4.3") + `<span class="sr"> right</span>` : svg("M3.8 3.8l8.4 8.4M12.2 3.8l-8.4 8.4") + `<span class="sr"> wrong</span>`;
+
+/* one screen: the same claim in two contexts, read by one reader. The only difference between
+   them is the paper's method: six random documents in front of the same three passages. */
+const LANES = [
+  {cell:"top3_bm25",  kick:"Spring baseline",                         sub:"BM25 top-3 passages"},
+  {cell:"mixed_bm25", kick:"The paper's method · the power of noise", sub:"the same top-3 + 6 random documents", paper:true},
+];
+const CELLS = LANES.map(l => l.cell);
+
+/* the three cases of the protocol */
+const CASES = [
+  {key:"hero", claim:"1140", lab:"Hero · claim 1140",
+   phi2:{cap:"Hero: the paper's method wins. Six random documents before the same three passages, and the reader's answer becomes the right one.",
+         stat:() => `Why: not by reading. The evidence is in neither context, and with nine documents Phi-2 no longer cites: for ${noCitation("phi2", "mixed_bm25")} of the 188 claims it writes a tenth document.`},
+   llama2:{cap:"Second reader, Llama-2: SUPPORT with or without the random documents. On this claim the method changes nothing.",
+           stat:"Its score rises with the noise, a difference we did not test: Llama-2 answers SUPPORT to 180, then 170, of the 188 claims."}},
+  {key:"failure", claim:"53", lab:"Failure · claim 53",
+   phi2:{cap:"Failure: the method loses. Same three passages, evidence ranked first; six random documents before them, and the answer becomes the wrong one.",
+         stat:f => `Row 4 says why: the opposite claim gets the same answer on both sides. Over the 188 claims the random documents fix ${f[0]} of Phi-2's answers and break ${f[1]}.`},
+   llama2:{cap:"Second reader, Llama-2: SUPPORT to this claim and to its opposite, on both sides. It is right here without reading.",
+           stat:"Its score rises with the noise, a difference we did not test: Llama-2 answers SUPPORT to 180, then 170, of the 188 claims."}},
+  {key:"wild", lab:"Wildcard · your claim"},
+];
+const BACKUP = "130";                  // the wildcard shown if the room proposes nothing
+
+/* state */
+let cs = 0, mode = "guided";
+let cur = CASES[0].claim, reader = "phi2";
+let left = 600, ticking = false;
+
+/* ---------- the stage, built once: a rail and three lanes of six rows ---------- */
+function buildStage(){
+  let html = LANES.map((l, i) => `<div class="lanebg c${i + 2}${l.paper ? " paper" : ""}"></div>`).join("") +
+    `<div class="rc rl c1 r1" id="rail2"></div><div class="rc rl c1 r4" id="rail3"></div>` +
+    `<div class="rc rl c1 r5" id="rail4"></div><div class="rc rl c1 r6" id="rail5"></div>`;
+  LANES.forEach((l, i) => {
+    const c = "c" + (i + 2);
+    html += `<h2 class="lc ${c} r1"><span class="kick">${l.kick}</span><span class="sub">${l.sub}</span></h2>` +
+      `<div class="lc ${c} r2 chips" id="c${i}"></div>` +
+      `<div class="lc ${c} r3 kw"><div class="proof" id="p${i}"></div><div class="flow"></div></div>` +
+      `<div class="lc ${c} r4 ans" id="a${i}"></div>` +
+      `<div class="lc ${c} r5 opp" id="o${i}"></div>` +
+      `<div class="lc ${c} r6 tot" id="t${i}"></div>`;
+  });
+  $("stage").innerHTML = html;
+  $("stage").style.setProperty("--lanes", LANES.length);
+}
+const rail = (n, name, note) => `<span class="n${typeof n === "number" ? "" : " " + n}">${typeof n === "number" ? n : ""}</span><span class="w"><b>${name}</b><small>${note}</small></span>`;
+
+/* ---------- pieces of a context ---------- */
+function kindOf(cell, row, n){
+  if (row.e.includes(n)) return "proof";
+  if (row.g.includes(n)) return "abs";
+  if (cell.startsWith("random")) return "rnd";
+  if (cell.startsWith("mixed")) return n <= 6 ? "rnd" : "ret";        // six random documents, then the top-3
+  if (cell.startsWith("top3")) return "ret";
+  return "dis";
+}
+function rankOf(cell, row, n){        // retrieved lists are fed best-ranked last
+  return cell.startsWith("top3") || (cell.startsWith("mixed") && n > 6) ? row.m.length - n + 1 : 0;
+}
+function chipLabel(kind, rank){
+  const r = rank ? ` · rank ${rank}` : "";
+  if (kind === "proof") return "★ evidence" + r;
+  if (kind === "abs") return "☆ right abstract" + r;
+  if (kind === "rnd") return "random";
+  if (kind === "ret") return "rank " + rank;
+  return "distractor";
+}
+function chipsHTML(cell, row, i){        // the documents in prompt order, then the claim (the instruction, the same everywhere, is in the rail)
+  const out = [];
+  let rnd = [];
+  const flush = () => { if (rnd.length){ out.push(`<span class="rnds"><span class="rn">random</span>${rnd.join("")}</span>`); rnd = []; } };
+  row.m.forEach((pid, k) => {
+    const n = k + 1, kind = kindOf(cell, row, n);
+    if (kind === "rnd"){ rnd.push(`<button class="chip k-rnd" data-i="${i}" data-n="${n}">[${n}]</button>`); return; }
+    flush();
+    out.push(`<button class="chip k-${kind}" data-i="${i}" data-n="${n}"><b>[${n}]</b> ${chipLabel(kind, rankOf(cell, row, n))}</button>`);
+  });
+  flush();
+  const last = out.pop();
+  return out.join("") + `<span class="tail">${last}<span class="chip dark">claim</span></span>`;
+}
+function evidenceIn(cid, pid){        // sentence positions (inside the window) that are annotated evidence
+  const [doc, span] = pid.split(":");
+  const a = +span.split("-")[0];
+  const ev = D.claims[cid].ev[doc] || [];
+  return ev.map(i => i - a).filter(i => i >= 0 && i < D.passages[pid].length);
+}
+function evText(cid, pid){            // the annotated evidence sentences of a window, in order
+  let out = "", last = -2;
+  for (const i of evidenceIn(cid, pid)){ out += (last >= 0 && i > last + 1 ? " … " : " ") + D.passages[pid][i]; last = i; }
+  return out.trim();
+}
+const oraclePid = cid => D.cells.phi2.gold_only[cid].m[0];
+function keyHTML(cell, row, cid){     // what matters in this context: where the evidence is, or what stands in its place
+  const c = D.claims[cid];
+  const retrieved = cell.startsWith("top3") || cell.startsWith("mixed"), again = cell.startsWith("mixed");
+  if (row.e.length){
+    const n = row.e[0], pid = row.m[n - 1], own = evText(cid, pid), isLast = n === row.m.length;
+    if (own !== evText(cid, oraclePid(cid)))        // this window holds another part of the annotated evidence
+      return ["has", `<span class="lab"><b>[${n}]</b> holds evidence — its annotated sentence:</span><span class="txt">${esc(own)}</span>`, n];
+    const what = cell === "gold_only" ? `<b>[1]</b> is the evidence above, alone.`
+      : retrieved ? `<b>[${n}]</b> holds the evidence above: rank ${rankOf(cell, row, n)}${isLast ? ", last before the claim" : ""}.`
+      : `<b>[${n}]</b> is the evidence above${isLast ? ", last before the claim" : ""}.`;
+    return ["has", `<span class="lab">${what}</span>`, n];
+  }
+  if (row.g.length){
+    const n = row.g[0], pid = row.m[n - 1];
+    if (again) return ["lacks", `<span class="lab"><b>[${n}]</b> is the same window as on the left: the right abstract, without its evidence.</span>`, n];
+    const s = D.passages[pid][(c.match && c.match[pid]) || 0];
+    return ["lacks", `<span class="lab"><b>[${n}]</b> is the right abstract, without its evidence. Closest sentence to the claim:</span><span class="txt">${esc(s)}</span>`, n];
+  }
+  return ["none", `<span class="lab">no evidence here</span>` + (again ? "The same top-3 as on the left, after the random documents."
+    : `The evidence abstract is not in this top-3 (${c.rb ? "rank " + c.rb : "beyond rank 100"} in this BM25 run).`), 0];
+}
+function citeHTML(cell, row){
+  if (!row.c.length) return "cites nothing";
+  const n = row.c[0];
+  // after its answer the reader may go on writing documents, in the prompt's own format: that is not a citation
+  if (/^\s*(?:SUPPORT|CONTRADICT)\b[^\n\[]*\n\s*Document \[\d+\]\(Title/.test(row.o)) return `no citation: it writes a “Document <b>[${n}]</b>”`;
+  if (n < 1 || n > row.m.length) return `cites <b>[${n}]</b> → made up`;        // a document number that was never given
+  const what = {proof:"<b>the evidence</b>", abs:"wrong window", rnd:"random", ret:"no evidence", dis:"a distractor"}[kindOf(cell, row, n)];
+  return `cites <b>[${n}]</b> → ${what}`;
+}
+function noCitation(m, cell){      // the answers whose first document number was never given
+  let n = 0;
+  for (const id in D.claims){ const r = D.cells[m][cell][id]; if (r.c.length && r.c[0] > r.m.length) n++; }
+  return n;
+}
+const label = p => p === "None" ? "no label" : p;
+
+/* ---------- the screen ---------- */
+function fillLane(i){
+  const cell = CELLS[i], row = D.cells[reader][cell][cur];
+  $("c" + i).innerHTML = chipsHTML(cell, row, i);
+  const [cls, html, n] = keyHTML(cell, row, cur);
+  const p = $("p" + i);
+  p.className = "proof " + cls; p.innerHTML = html;
+  p.onclick = n ? () => showPassage(i, n) : null;
+  $("a" + i).innerHTML = `<div class="v ${row.k ? "ok" : "ko"}" data-i="${i}" title="click: the raw output">` +
+    `<span class="badge">${label(row.p)}${mark(row.k)}</span><span class="cite">${citeHTML(cell, row)}</span></div>`;
+  const pair = D.claims[cur].pair, o = $("o" + i);
+  o.hidden = !pair;
+  if (pair){
+    const r2 = D.cells[reader][cell][pair];
+    o.classList.toggle("ok", !!r2.k); o.classList.toggle("ko", !r2.k);
+    o.innerHTML = `<span class="badge">${label(r2.p)}${mark(r2.k)}</span><span class="same">` +
+      (r2.p === row.p ? "<b>same answer</b> to both claims" : "the answer <b>changes</b> with the claim") + `</span>`;
+  }
+  $("t" + i).innerHTML = `<b>${D.stats[reader + "_" + cell].bal.toFixed(3)}</b><small>over the 188 claims</small>`;
+}
+function fitLane(i){        // a long sentence: as many whole lines as the lane has room for (nine at most), then "…"; a click shows all of it
+  const p = $("p" + i), txt = p.querySelector(".txt");
+  if (!txt) return;
+  txt.style.webkitLineClamp = 9;
+  for (let n = 8; n >= 1 && p.scrollHeight > p.clientHeight + 1; n--) txt.style.webkitLineClamp = n;
+}
+function renderClaim(){
+  const c = D.claims[cur];
+  const t = $("claimtext");
+  t.textContent = "“" + c.t + "”";
+  t.className = c.t.length > 120 ? "long" : "";
+  $("truth").textContent = "truth: " + c.lab;
+  $("rail1").innerHTML = rail(1, "The claim", "claim " + cur);
+  $("railev").innerHTML = rail("dot", "Its evidence", "from SciFact");
+  $("evtxt").textContent = evText(cur, oraclePid(cur));
+  $("evid").onclick = () => showPassageOf("gold_only", 1);
+  const pair = c.pair;
+  $("railop").hidden = $("oppc").hidden = !pair;
+  if (pair){
+    $("railop").innerHTML = rail("ring", "Its opposite", "claim " + pair);
+    $("oppc").innerHTML = `“${esc(D.claims[pair].t)}” — <b>truth: ${D.claims[pair].lab}</b>, ` +
+      (oraclePid(pair) === oraclePid(cur) ? "same evidence" : "same abstract, another evidence sentence");
+    $("oppc").onclick = () => { explore(); cur = pair; render(); };
+  }
+}
+function renderRails(){
+  const pair = D.claims[cur].pair;
+  $("rail2").innerHTML = rail(2, "Context", "what the reader is given, in this order, after the")
+    .replace(/<\/span>$/, `<button class="chip dark" id="instr">instruction</button></span>`);
+  $("instr").onclick = showInstruction;
+  $("rail3").innerHTML = rail(3, "Answer", "by " + MODELS[reader]);
+  $("rail4").hidden = !pair;
+  if (pair) $("rail4").innerHTML = rail(4, "Control", "on its opposite");
+  $("rail5").innerHTML = rail(pair ? 5 : 4, "Score", "0.5 = chance");
+}
+function outcome(i){ return D.cells[reader][CELLS[i]][cur].k ? "right" : "wrong"; }
+function flips(m){                 // against the baseline, the answers the method fixes and the answers it breaks
+  let fixed = 0, broken = 0;
+  for (const id in D.claims){
+    const a = D.cells[m].top3_bm25[id].k, b = D.cells[m].mixed_bm25[id].k;
+    if (!a && b) fixed++;
+    if (a && !b) broken++;
+  }
+  return [fixed, broken];
+}
+function renderCaption(){
+  const c = CASES[cs], f = flips(reader);
+  let cap, stat;
+  if (mode === "guided" && c.claim === cur) ({cap, stat} = c[reader]);
+  else {
+    const row = D.cells[reader].top3_bm25[cur];
+    const what = row.e.length ? "the evidence is in the retrieved top-3"
+               : row.g.length ? "the right abstract is retrieved, but not the window with the evidence"
+               : "the evidence abstract is not in the top-3";
+    cap = `${MODELS[reader]} on claim ${cur}. Baseline: ${what} — ${outcome(0)}. After six random documents: ${outcome(1)}.`;
+    stat = f => `Over the 188 claims the random documents fix ${f[0]} of ${MODELS[reader]}'s answers and break ${f[1]}` +
+      (reader === "phi2" ? "." : "; its score rises, a difference we did not test.");
+  }
+  if (typeof stat === "function") stat = stat(f);
+  $("cap").innerHTML = nb(esc(cap));
+  $("stat").innerHTML = nb(esc(stat));
+}
+function render(){
+  $("where").textContent = mode === "explore" ? (cur === lastWild ? "Wildcard · claim " : "Claim ") + cur : CASES[cs].lab;
+  document.querySelectorAll("#cases button").forEach((b, i) => b.classList.toggle("on", i === cs));
+  document.querySelectorAll("#readerseg button").forEach(b => b.classList.toggle("on", b.dataset.m === reader));
+  renderClaim(); renderRails(); renderCaption();        // first: their heights decide how much room the lanes get
+  for (let i = 0; i < LANES.length; i++) fillLane(i);
+  for (let i = 0; i < LANES.length; i++) fitLane(i);
+  bindDetails();
+}
+
+/* ---------- detail overlay: a passage, a raw output, the instruction ---------- */
+function hidePick(){ $("pick").hidden = true; $("wq").blur(); }        // the search box gives the keyboard back at once
+function openDetail(){ hidePick(); $("detail").hidden = false; }      // one panel at a time
+function showPassage(i, n){ showPassageOf(CELLS[i], n); }
+function showPassageOf(cell, n){
+  const row = D.cells.phi2[cell][cur], pid = row.m[n - 1], doc = pid.split(":")[0];
+  const ev = evidenceIn(cur, pid);
+  $("dtitle").textContent = `[${n}] ${D.docs[doc]}`;
+  $("dbody").className = "";
+  $("dbody").innerHTML = D.passages[pid].map((s, k) => `<span class="s ${ev.includes(k) ? "ev" : ""}">${esc(s)}</span>`).join(" ");
+  $("dmeta").textContent = `passage ${pid} — ${chipLabel(kindOf(cell, row, +n), 0)} · exactly what the reader was shown (prompt rebuilt and md5-checked against the frozen run)` +
+    (ev.length ? " · highlighted: the annotated evidence" : "");
+  openDetail();
+}
+function showRaw(i){
+  const row = D.cells[reader][CELLS[i]][cur];
+  $("dtitle").textContent = `${MODELS[reader]} — raw output, as generated`;
+  $("dbody").className = "rawout";
+  $("dbody").textContent = row.o.trim() || "(empty)";
+  $("dmeta").textContent = "greedy decoding, at most 50 new tokens. The parser reads the first SUPPORT / CONTRADICT and every [n]; whatever follows is ignored." +
+    (row.p === "None" ? " Here it finds neither word: by the pre-declared rule the answer counts as wrong (4 of the 4,512 stored outputs)." : "");
+  openDetail();
+}
+function showInstruction(){
+  $("dtitle").textContent = "The instruction, exactly as sent";
+  $("dbody").className = "";
+  $("dbody").textContent = D.meta.instruction;
+  $("dmeta").textContent = "Then “Documents:”, the numbered passages in the order shown, the claim and “Answer:”. A raw prompt, no chat template, as in the paper's code.";
+  openDetail();
+}
+function bindDetails(){
+  document.querySelectorAll("#stage button.chip[data-n]").forEach(b => b.onclick = () => showPassage(+b.dataset.i, +b.dataset.n));
+  document.querySelectorAll("#stage .v").forEach(b => b.onclick = () => showRaw(+b.dataset.i));
+}
+
+/* ---------- the three cases ---------- */
+function explore(){ mode = "explore"; }
+function applyCase(){               // a case always opens on the first reader
+  mode = "guided"; reader = "phi2";
+  hidePick(); $("detail").hidden = true;
+  const c = CASES[cs];
+  cur = c.claim || lastWild || BACKUP;
+  render();
+  if (c.key === "wild") showPick();
+}
+function touch(){ if (!ticking && left === 600) startTimer(); }      // the clock starts with the first move
+function go(d){
+  touch();
+  if (mode === "explore" && d < 0){ applyCase(); return; }       // back to the case where we left it
+  const n = cs + d;
+  if (n < 0 || n >= CASES.length) return;
+  cs = n; applyCase();
+}
+function jump(n){ touch(); cs = n; applyCase(); }
+function setReader(m){ touch(); reader = m; render(); }
+
+/* ---------- wildcard ---------- */
+let lastWild = null;
+const STOP = new Set("the of in a an is are was to and or by for with on at as that than from its it be not no".split(" "));
+function score(q, text){        // share of the query's content words found in the text, longer words weigh more
+  const qs = q.toLowerCase().split(/[^a-z0-9α-ω]+/).filter(w => w.length >= 2 && !STOP.has(w));
+  if (!qs.length) return 0;
+  const t = text.toLowerCase();
+  const len = ws => ws.reduce((n, w) => n + w.length, 0);
+  return len(qs.filter(w => t.includes(w))) / len(qs);
+}
+function hitHTML(id){
+  const c = D.claims[id];
+  return `<button class="hit" data-id="${id}"><span class="id">claim ${id}</span><span>${esc(c.t)}</span>` +
+    `<span class="tag">${c.lab}${c.pair ? " · ⇄ " + c.pair : ""}</span></button>`;
+}
+const SHOWN = 7;                       // hits that fit without scrolling
+function fillHits(q){
+  const ids = Object.keys(D.claims), qid = q.trim();
+  let html;
+  if (qid.length < 2 && !has(D.claims, qid) && !has(D.others, qid)) html = "";      // nothing to say on one letter
+  else {
+    let ranked = ids.map(id => [score(q, id + " " + D.claims[id].t), id]).filter(x => x[0] > 0)
+                    .sort((x, y) => y[0] - x[0] || +x[1] - +y[1]);
+    if (has(D.claims, qid)) ranked = [[1, qid]].concat(ranked.filter(x => x[1] !== qid));   // a claim number comes first
+    // a typed sentence that is one of the 112 unlabelled claims is named first; otherwise those only fill spare room
+    const typed = q.trim().split(/\s+/).length >= 4;
+    let off = Object.keys(D.others).map(id => [id === qid ? 1 : score(q, id + " " + D.others[id]), id]).filter(x => x[0] >= .999);
+    off = off.slice(0, typed ? 2 : Math.max(0, Math.min(2, SHOWN - ranked.length)));
+    const room = SHOWN - off.length;
+    const offHTML = off.map(x => `<div class="hit off"><span class="id">claim ${x[1]}</span><span>${esc(D.others[x[1]])}</span><span class="tag">no label in SciFact: cannot be scored</span></div>`).join("");
+    html = (typed ? offHTML : "") + ranked.slice(0, room).map(x => hitHTML(x[1])).join("") + (typed ? "" : offHTML);
+    if (ranked.length > room) html += `<p class="note">+ ${ranked.length - room} more — add a word to narrow down.</p>`;
+    if (!ranked.length) html = `<p class="note"><b>No labelled claim on that.</b> Pick one of the topics above, or draw a claim at random.</p>` + html;
+  }
+  $("hits").innerHTML = html;
+  $("hits").querySelectorAll("button.hit").forEach(b => b.onclick = () => pick(b.dataset.id));
+}
+const TOPICS = ["cancer", "virus", "stem cells", "neurons", "infection", "transplantation", "diabetes", "inflammation", "vitamin", "open access", "mice"];
+function showPick(){
+  $("detail").hidden = true; $("pick").hidden = false; $("wq").value = ""; fillHits("");
+  $("topics").innerHTML = "topics among the 188: " + TOPICS.map(t => `<button>${t}</button>`).join("");
+  $("topics").querySelectorAll("button").forEach(b => b.onclick = () => { $("wq").value = b.textContent; fillHits(b.textContent); $("wq").focus(); });
+  setTimeout(() => { const w = $("wq"); if (w && !$("pick").hidden) w.focus(); }, 30);
+}
+function pick(id){
+  hidePick(); lastWild = id; quiet = performance.now() + 500;
+  cs = CASES.length - 1; explore(); cur = id; reader = "phi2"; render();
+}
+$("wq").oninput = e => fillHits(e.target.value);
+$("wrand").onclick = () => { const ids = Object.keys(D.claims); pick(ids[Math.floor(Math.random() * ids.length)]); };
+$("wpairs").onclick = () => {
+  const ids = Object.keys(D.claims).filter(id => D.claims[id].pair && +id < +D.claims[id].pair);
+  $("hits").innerHTML = ids.map(id => `<button class="hit" data-id="${id}"><span class="id">${id} ⇄ ${D.claims[id].pair}</span><span>${esc(D.claims[id].t)}</span></button>`).join("");
+  $("hits").querySelectorAll("button.hit").forEach(b => b.onclick = () => pick(b.dataset.id));
+};
+
+/* ---------- timer ---------- */
+function paintTimer(){
+  const t = $("timer");
+  t.textContent = String(Math.floor(left / 60)).padStart(2, "0") + ":" + String(left % 60).padStart(2, "0");
+  t.classList.toggle("warn", left <= 120 && left > 30);
+  t.classList.toggle("late", left <= 30);
+  t.classList.toggle("paused", !ticking && left > 0);                   // a stopped clock looks stopped
+}
+function startTimer(){ ticking = true; paintTimer(); }
+setInterval(() => { if (ticking && left > 0){ left--; paintTimer(); } }, 1000);
+$("timer").onclick = () => { ticking = !ticking; paintTimer(); };
+$("timer").ondblclick = () => { left = 600; ticking = false; paintTimer(); };
+
+/* ---------- controls ---------- */
+document.querySelectorAll("#cases button").forEach(b => b.onclick = e => { if (e.detail < 2) jump(+b.dataset.case); });
+document.querySelectorAll("#readerseg button").forEach(b => b.onclick = () => setReader(b.dataset.m));
+for (const id of ["pick", "detail"]) $(id).addEventListener("click", e => { if (e.target.id === id){ id === "pick" ? hidePick() : $(id).hidden = true; quiet = performance.now() + 500; } });
+let quiet = 0;       // the second click of a double-click must not reach what a closing panel uncovers
+document.addEventListener("click", e => { if (e.detail > 1 && performance.now() < quiet){ e.stopPropagation(); e.preventDefault(); } }, true);
+document.addEventListener("click", () => { const a = document.activeElement; if (a && a.tagName === "BUTTON") a.blur(); });
+document.addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  stopRecording();                                            // any key hands the recording back to the keyboard
+  const typing = e.target.tagName === "INPUT" && !$("pick").hidden;
+  if (e.key === "Escape"){
+    if (!$("detail").hidden) $("detail").hidden = true;
+    else if (!$("pick").hidden) hidePick();
+    return;
+  }
+  if (e.key === "Tab"){ e.preventDefault(); return; }
+  if (typing){                                                // an empty search box lets the case keys through
+    const empty = !e.target.value.trim();
+    if (e.key === "Enter"){ const f = $("hits").querySelector("button.hit"); if (f) f.click(); }
+    else if (empty && (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " ")){ e.preventDefault(); go(1); }
+    else if (empty && (e.key === "ArrowLeft" || e.key === "PageUp")){ e.preventDefault(); go(-1); }
+    return;
+  }
+  if (!$("detail").hidden){ $("detail").hidden = true; return; }
+  if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " "){ e.preventDefault(); go(1); }
+  else if (e.key === "ArrowLeft" || e.key === "PageUp"){ e.preventDefault(); go(-1); }
+  else if (e.key === "l" || e.key === "L") setReader(reader === "phi2" ? "llama2" : "phi2");
+  else if (e.key === "t" || e.key === "T") $("timer").click();
+  else {
+    const d = /^(?:Digit|Numpad)([1-3])$/.exec(e.code || "");            // the digit keys, whatever the layout (AZERTY types & é ")
+    const letter = {h:1, f:2, w:3}, key = String(e.key).toLowerCase();
+    const n = d ? +d[1] : "123".indexOf(e.key) + 1 || (has(letter, key) ? letter[key] : 0);
+    if (n) jump(n - 1);
+  }
+});
+
+/* ---------- recording mode: demo.html#record plays the cases in two minutes ---------- */
+const REC = [["hero","phi2",50], ["failure","phi2",44], ["wild","phi2",26]];      // case, reader, seconds
+let recTimer = null;
+function stopRecording(){ if (recTimer){ clearTimeout(recTimer); recTimer = null; } }
+document.addEventListener("mousedown", stopRecording);      // a click hands it back too
+function record(speed){
+  stopRecording();
+  left = 120; ticking = true; paintTimer();                 // the clock counts the two minutes down
+  let i = 0;
+  const show = () => {
+    const [key, m] = REC[i];
+    cs = CASES.findIndex(c => c.key === key); applyCase();
+    if (key === "wild") pick(BACKUP);                        // the recording shows the prepared wildcard
+    reader = m; render();
+    recTimer = i < REC.length - 1 ? setTimeout(() => { i++; show(); }, 1000 * REC[i][2] / speed) : null;
+  };
+  show();
+}
+
+/* ---------- deep links: #case=failure · #claim=51&reader=llama2 · #selftest · #record ---------- */
+function fromHash(){
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.has("selftest")){ selftest(); return true; }
+  if (h.has("record")){ record(+h.get("record") || 1); return true; }
+  const rd = has(MODELS, h.get("reader")) ? h.get("reader") : "phi2";
+  if (h.has("case")){
+    cs = Math.max(0, CASES.findIndex(c => c.key === h.get("case"))); applyCase();
+    if (rd !== reader){ reader = rd; render(); }
+    return true;
+  }
+  if (h.has("claim") && has(D.claims, h.get("claim"))){ explore(); cur = h.get("claim"); reader = rd; render(); return true; }
+  return false;
+}
+let tested = false;                     // the self-test replaces the page: a later link needs a fresh load
+window.addEventListener("hashchange", () => tested ? location.reload() : fromHash());
+
+/* ---------- self-test: open demo.html#selftest before the talk ---------- */
+function selftest(){
+  const out = [];
+  const chk = (name, fn) => { let v; try { v = fn(); } catch (e){ v = "exception: " + e.message; } out.push([name, v === true, v]); };
+  const ids = Object.keys(D.claims);
+  const k = (m, c, id) => D.cells[m][c][id].k, p = (m, c, id) => D.cells[m][c][id].p;
+  chk("188 labelled claims, 112 unlabelled", () => ids.length === 188 && Object.keys(D.others).length === 112 || ids.length);
+  chk("12 contexts × 2 readers × 188 outputs", () => {
+    for (const m in MODELS){
+      if (Object.keys(D.cells[m]).length !== 12) return m + " cells";
+      for (const c in D.cells[m]) if (Object.keys(D.cells[m][c]).length !== 188) return m + "/" + c;
+    }
+    return true;
+  });
+  chk("every passage of every prompt is embedded", () => {
+    for (const m in MODELS) for (const c in D.cells[m]) for (const id of ids)
+      for (const pid of D.cells[m][c][id].m) if (!D.passages[pid] || !D.docs[pid.split(":")[0]]) return pid;
+    return true;
+  });
+  chk("BM25 top-3: evidence abstract for 161 claims, evidence in the window for 121", () => {
+    const g = ids.filter(id => D.cells.phi2.top3_bm25[id].g.length).length;
+    const e = ids.filter(id => D.cells.phi2.top3_bm25[id].e.length).length;
+    return g === 161 && e === 121 || g + "/" + e;
+  });
+  chk("the method's context is six random documents, then the very same top-3, for all 188 claims", () =>
+    ids.every(id => { const t = D.cells.phi2.top3_bm25[id].m, x = D.cells.phi2.mixed_bm25[id].m;
+                      return t.length === 3 && x.length === 9 && x.slice(6).join() === t.join() && D.cells.phi2.gold_only[id].e.length === 1; }) || "changed");
+  chk("the scores on screen (Phi-2 0.663 then 0.642; Llama-2 0.527 then 0.570)", () =>
+    CELLS.map(c => D.stats["phi2_" + c].bal).join() === "0.663,0.642" &&
+    CELLS.map(c => D.stats["llama2_" + c].bal).join() === "0.527,0.57" || "changed");
+  chk("the counts the captions quote (Phi-2: 7 answers fixed, 14 broken, a tenth document written for 185 claims; Llama-2: 180 then 170 SUPPORT answers)", () =>
+    flips("phi2").join() === "7,14" && flips("llama2").join() === "8,4" &&
+    noCitation("phi2", "mixed_bm25") === 185 && noCitation("phi2", "top3_bm25") === 2 &&
+    D.stats.llama2_top3_bm25.s === 180 && D.stats.llama2_mixed_bm25.s === 170 || "changed");
+  chk("hero, claim 1140: wrong with the baseline, right with the method, the evidence in neither context", () =>
+    D.claims["1140"].lab === "CONTRADICT" && CELLS.map(c => k("phi2", c, "1140")).join() === "0,1" &&
+    CELLS.map(c => k("llama2", c, "1140")).join() === "0,0" && CELLS.every(c => p("llama2", c, "1140") === "SUPPORT") &&
+    CELLS.every(c => D.cells.phi2[c]["1140"].e.length === 0 && D.cells.phi2[c]["1140"].g.length === 1) &&
+    D.cells.phi2.mixed_bm25["1140"].c[0] > D.cells.phi2.mixed_bm25["1140"].m.length || "changed");
+  chk("failure, claim 53: right with the baseline, wrong with the method, the evidence last before the claim in both", () =>
+    D.claims["53"].lab === "SUPPORT" && D.claims["53"].pair === "51" &&
+    CELLS.map(c => k("phi2", c, "53")).join() === "1,0" && CELLS.map(c => k("llama2", c, "53")).join() === "1,1" &&
+    CELLS.every(c => { const r = D.cells.phi2[c]["53"]; return r.e[0] === r.m.length; }) || "changed");
+  chk("control, claim 51: the opposite claim gets the same answer on both sides", () =>
+    CELLS.map(c => p("phi2", c, "51")).join() === "SUPPORT,CONTRADICT" &&
+    CELLS.map(c => p("phi2", c, "53")).join() === "SUPPORT,CONTRADICT" &&
+    CELLS.every(c => p("llama2", c, "51") === "SUPPORT" && p("llama2", c, "53") === "SUPPORT") || "changed");
+  chk("backup wildcard, claim " + BACKUP + ": wrong on both sides, and the same answer as its opposite claim", () =>
+    CELLS.map(c => k("phi2", c, BACKUP)).join() === "0,0" && D.claims[BACKUP].pair === "129" &&
+    CELLS.every(c => p("phi2", c, BACKUP) === "CONTRADICT" && p("phi2", c, "129") === "CONTRADICT") || "changed");
+  chk("the recording plays in 120 seconds", () => REC.reduce((x, y) => x + y[2], 0) === 120 || "changed");
+  chk("6 pairs of opposite claims, resolving both ways, on the same evidence abstract; 51 and 53 on the same passage", () => {
+    const pr = ids.filter(id => D.claims[id].pair), doc = id => oraclePid(id).split(":")[0];
+    return pr.length === 12 && oraclePid("51") === oraclePid("53") &&
+      pr.every(id => D.claims[D.claims[id].pair].pair === id && doc(id) === doc(D.claims[id].pair) && D.claims[id].lab !== D.claims[D.claims[id].pair].lab) || pr.length;
+  });
+  chk("every claim renders with both readers", () => {
+    explore();
+    for (const m in MODELS) for (const id of ids){
+      reader = m; cur = id; render();
+      for (let i = 0; i < LANES.length; i++) if (!$("a" + i).querySelector(".badge") || !$("c" + i).children.length || !$("t" + i).textContent) return m + "/" + id;
+    }
+    return true;
+  });
+  chk("the three cases open", () => { for (let i = 0; i < CASES.length; i++){ cs = i; applyCase(); hidePick(); } return true; });
+  chk("search: 'ALDH1' finds 51 and 53; 'breast cancer' finds claims", () => {
+    const f = q => ids.map(id => [score(q, id + " " + D.claims[id].t), id]).filter(x => x[0] > 0).sort((x, y) => y[0] - x[0] || +x[1] - +y[1]).map(x => x[1]);
+    const a = f("ALDH1");
+    return a.includes("51") && a.includes("53") && f("breast cancer").length > 3 || a.join(",");
+  });
+  chk("nothing is loaded from the network", () => {
+    const ext = [...document.querySelectorAll("[src],[href]")].map(n => n.getAttribute("src") || n.getAttribute("href")).filter(u => /^(https?:)?\/\//.test(u));
+    return ext.length === 0 || ext.join(",");
+  });
+  ticking = false; tested = true;
+  const ok = out.every(x => x[1]);
+  document.body.innerHTML = `<div style="padding:2rem 2.6rem; font-size:1rem; line-height:1.7">
+    <h1 style="font-size:1.5rem">demo self-test — <span id="verdict" style="color:${ok ? "var(--ok)" : "var(--no)"}">${ok ? "ALL PASS ✓" : "FAILURES ✗"}</span></h1>
+    <p style="color:var(--soft)">Run this on the presentation laptop before the talk.
+      <a href="#case=hero" style="color:var(--saclay); font-weight:700">▶ open the demo</a> ·
+      <a href="#record" style="color:var(--saclay); font-weight:700">● recording mode (2 minutes)</a></p>
+    <table style="margin-top:.8rem; border-collapse:collapse">${out.map(([n, good, v]) =>
+      `<tr><td style="padding:.1rem .9rem .1rem 0; font-weight:800; color:${good ? "var(--ok)" : "var(--no)"}">${good ? "✓" : "✗"}</td><td style="padding:.1rem 1.2rem .1rem 0">${esc(n)}</td><td style="color:var(--no)">${good ? "" : esc(String(v))}</td></tr>`).join("")}</table></div>`;
+}
+
+/* ---------- boot ---------- */
+buildStage();
+window.addEventListener("resize", () => { if (!tested) render(); });       // same screen, measured again
+paintTimer();
+if (!fromHash()) applyCase();
+</script>
+</body>
+</html>

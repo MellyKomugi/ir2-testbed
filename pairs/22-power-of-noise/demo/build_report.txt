@@ -1,0 +1,25 @@
+claims: 188 labelled dev claims, 112 without a label
+corpus: 5183 abstracts, 5183 titles
+scatter rows joined: 4512
+testbed BM25 run: evidence abstract ranked first for 136/188, in the top-3 for 158/188
+prompt hashes rebuilt and verified: 4512/4512
+every output re-parsed == scatter_claims.csv; the oracle window always holds the proof
+top3_bm25: evidence abstract in the top-3 for 161/188; a complete evidence set in the shown window for 121/188
+top3_bge: evidence abstract in the top-3 for 170/188; a complete evidence set in the shown window for 131/188
+scores and predicted-label counts == score_report.txt for 24 cells
+pairs of opposite claims (hand-checked):
+  248 SUPP: Chenodeosycholic acid treatment increases whole-body energy expenditure.
+  249 CONT: Chenodeosycholic acid treatment reduces whole-body energy expenditure.
+  129 CONT: Articles published in open access format are less likely to be cited than traditional journals.
+  130 SUPP: Articles published in open access format are more likely to be cited than traditional journals.
+  532 CONT: Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.
+  533 SUPP: Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.
+  1335 SUPP: UCB T cells maintain high TCR diversity after transplantation.
+  1336 CONT: UCB T cells reduce TCR diversity after transplantation.
+  218 SUPP: CX3CR1 on the Th2 cells promotes airway inflammation.
+  219 CONT: CX3CR1 on the Th2 cells suppresses airway inflammation.
+  51 CONT: ALDH1 expression is associated with better breast cancer outcomes.
+  53 SUPP: ALDH1 expression is associated with poorer prognosis in breast cancer.
+passages embedded: 2955; abstracts titled: 2187
+wrote demo_data.js: 3.7 MB
+wrote demo_standalone.html: 3.7 MB

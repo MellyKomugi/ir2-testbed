@@ -57,4 +57,5 @@ SciFact transfer (balanced accuracy, 188 claims, pre-declared contrasts):
 `p2/` (one-file method, frozen runs and draws, the 26,122 raw generations,
 `score_report.txt`, `scatter_claims.csv`, `figures/`) ; `reproduce.ipynb` (the NQ
 reproduction) ; `demo.md` (the three demo queries + fallback recording) ;
+`slides.pdf` (the slides of the talk, also saved as `slides-pair22.pdf`) ;
 `additional-documents/Protocols.md` (the protocol as submitted).

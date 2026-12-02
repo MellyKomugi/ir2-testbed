@@ -1,0 +1,18 @@
+# Analysis + SciFact transfer (CPU path: method.py, --score, --figures)
+# Pinned to the environment the P2 actually ran in.
+numpy==1.26.4
+scipy==1.17.1
+nltk==3.10.3
+rank-bm25==0.2.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+transformers==5.24.0
+sentence-transformers==6.3.0
+huggingface-hub==2.4.0
+torch==2.14.0
+pytrec-eval-terrier==0.5.11
+
+# NQ reproduction (reproduce.ipynb, generation on CUDA) ran with:
+# torch 2.15.0+cu132, transformers 5.23.0, bitsandbytes 0.50.2 (printed in cell 5),
+# plus python-dotenv, regex, gdown, ijson, and jupyter to open the notebook.
+# Install a CUDA build of torch for it.

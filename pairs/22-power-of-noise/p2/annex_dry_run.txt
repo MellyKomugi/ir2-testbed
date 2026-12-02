@@ -1,0 +1,5 @@
+phi2 controls: no overflow, tightest margin 822 (window bm25_k4_near, claim 1241, 1176 tokens)
+llama2 controls: no overflow, tightest margin 2631 (window bm25_k4_near, claim 343, 1415 tokens)
+e5b llama2 random_k4_near whole abstracts: 187/188 fit
+e5b llama2 bm25_k4_near whole abstracts: 184/188 fit
+e5b llama2 bge_k4_near whole abstracts: 184/188 fit

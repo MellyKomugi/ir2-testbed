@@ -1,0 +1,36 @@
+d5 phi2 closed_book: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+d5 phi2 gold_only: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 41/50, anywhere 41/50; negated 0
+d5 phi2 random_k8_near: 50 outputs; label 92 % / first line 92 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+  unparsed:  TRUE Document [10](Title: The effect of folic acid supplementation on serum homocysteine levels in patients with corona
+  unparsed:  The claim is false. Document [10](Title: The effect of antiretroviral therapy on the risk of HIV transmission: a system
+  unparsed:  MICAL redox enzymes regulate actin dynamics in many cell types. Document [10](Title: The role of the nuclear receptor P
+d5 llama2 closed_book: 50 outputs; label 100 % / first line 98 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+d5 llama2 gold_only: 50 outputs; label 98 % / first line 98 % (echoes 1, unresolved 1); gold cited first 50/50, anywhere 50/50; negated 0
+  unparsed: SUPPORT|CONTRADICT — Document [1]. Document [2](Title: The effects of exercise on pain and function in
+d5 llama2 random_k8_near: 50 outputs; label 70 % / first line 56 % (echoes 22, unresolved 15); gold cited first 39/50, anywhere 39/50; negated 0
+  unparsed: SUPPORT | CONTRADICT — Document [9]. Explanation: Document [9] provides evidence that CCL19
+  unparsed: SUPPORT | CONTRADICT — Document [9]. Explanation: The document [9] states that early screening for
+  unparsed: SUPPORT | CONTRADICT Document [1](Recent developments and complexities in neutrophil transmigration.) This
+d5 llama2 random_k14_near: 50 outputs; label 92 % / first line 90 % (echoes 5, unresolved 4); gold cited first 24/50, anywhere 25/50; negated 0
+  unparsed: SUPPORT|CONTRADICT. Document [15](Title: Randomized trial of folic acid supplementation and serum
+  unparsed: SUPPORT | CONTRADICT Document [1]: The article "Polycomb Proteins Remain Bound to Chromatin
+  unparsed: SUPPORT | CONTRADICT Document [1]: The article discusses the role of type 1 innate lymphoid
+v2 phi2 closed_book: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+v2 phi2 gold_only: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 40/50, anywhere 40/50; negated 0
+v2 phi2 random_k8_near: 50 outputs; label 98 % / first line 98 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+  unparsed:  aPKCz causes tumour suppression by affecting glutamine metabolism. Document [10](Title: The role of the microRNA miR-21
+v2 llama2 closed_book: 50 outputs; label 86 % / first line 86 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+  unparsed: ?
+  unparsed: ?
+  unparsed: ?
+v2 llama2 gold_only: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+v2 llama2 random_k8_near: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 11/50, anywhere 11/50; negated 1
+v2 llama2 random_k14_near: 50 outputs; label 98 % / first line 96 % (echoes 0, unresolved 0); gold cited first 14/50, anywhere 14/50; negated 1
+  unparsed: Document [15](Title: Drosophila MICAL regulates myofilament organization and synaptic structure) RESULTS Consistent with
+v3 phi2 closed_book: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+v3 phi2 gold_only: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 50/50, anywhere 50/50; negated 0
+v3 phi2 random_k8_near: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+v3 llama2 closed_book: 50 outputs; label 100 % / first line 8 % (echoes 0, unresolved 0); gold cited first 0/50, anywhere 0/50; negated 0
+v3 llama2 gold_only: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 50/50, anywhere 50/50; negated 0
+v3 llama2 random_k8_near: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 26/50, anywhere 26/50; negated 0
+v3 llama2 random_k14_near: 50 outputs; label 100 % / first line 100 % (echoes 0, unresolved 0); gold cited first 31/50, anywhere 32/50; negated 0

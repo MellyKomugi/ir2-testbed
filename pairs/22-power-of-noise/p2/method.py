@@ -5,9 +5,11 @@ rebuilds the run files, draws.json and dry_run.txt, and asserts the frozen contr
 numbers. The JSON outputs are never overwritten: a recomputation must give back the
 same content, or the script stops (the BGE run, not bit-reproducible across machines,
 is computed once then read back); dry_run.txt, a report, is rewritten each run.
-python method.py --pilot  runs the 50-claim pilot on the GPU machine (both models);
-python method.py --pilot-report  parses the generations back home.
-The full grid generation comes in a later pass."""
+GPU passes: --grid <model> [cells], --mixed <model>, --controls <model>,
+--e3 <model>, --e5b, --pilot; --pilot-report parses the pilot back home.
+CPU post-processing: --score re-parses the 26,122 stored generations into
+score_report.txt; --figures rebuilds figures/ from scatter_claims.csv;
+--annex-dry writes annex_dry_run.txt."""
 import bisect
 import hashlib
 import json

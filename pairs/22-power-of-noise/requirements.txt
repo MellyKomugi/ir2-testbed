@@ -14,5 +14,5 @@ pytrec-eval-terrier==0.5.11
 
 # NQ reproduction (reproduce.ipynb, generation on CUDA) ran with:
 # torch 2.15.0+cu132, transformers 5.23.0, bitsandbytes 0.50.2 (printed in cell 5),
-# plus python-dotenv, regex, gdown, ijson, and jupyter to open the notebook.
+# plus pandas, tqdm, python-dotenv, regex, gdown, ijson, and jupyter to open the notebook.
 # Install a CUDA build of torch for it.

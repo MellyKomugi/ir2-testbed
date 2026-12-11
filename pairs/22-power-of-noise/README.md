@@ -44,18 +44,29 @@ SciFact transfer (balanced accuracy, 188 claims, pre-declared contrasts):
 - the evidence helps: closed-book 0.619 -> gold-only 0.765 (Phi-2; McNemar
   p = 0.0005, Holm 0.0032) ; Llama-2 0.500 -> 0.570
 - no significant gain from noise anywhere: 0/46 noisy cells above gold-only on
-  Phi-2 (on Llama-2, 7/73 edge above by <= 0.031, none survives a test); at
-  k = 14 (Llama-2) the CI [-0.113, +0.001] excludes a gain of the paper's size
-  (+0.022)
+  Phi-2 (on Llama-2, 7/73 edge above by <= 0.031 and 4 more tie; none is a tested
+  contrast, none survives a test); at k = 14 (Llama-2) the CI [-0.113, +0.001]
+  excludes a gain of the paper's size (+0.022)
 - under the paper's own instruction (E3) the noisy cell collapses to 0.092
   (Phi-2; 159/188 unparseable outputs)
 - positions replicate on Phi-2: mid is the worst slot in 11/12 (arm, k) triples
   (mid vs near, Holm 0.022); near vs far is ns
+
+## Deviations from the submitted protocol
+
+- Precision. The SciFact readers ran in float16, while the public `Protocols.md`
+  announced 4-bit quantization: the frozen design record set float16 unless GPU
+  memory forced quantization, and the 24 GB school GPUs did not. Reported in the
+  report (Limitations and the "Declared deviations" appendix).
+- Random pool. The random-noise pool excludes each claim's cited abstracts but
+  not, as the protocol sheet announced, the query's top-100 retrieved passages.
+- Timing. Twelve timing generations on test prompts were run on 2026-11-23 to
+  time Phi-2; their outputs were never read for scores.
 
 ## Files
 
 `p2/` (one-file method, frozen runs and draws, the 26,122 raw generations,
 `score_report.txt`, `scatter_claims.csv`, `figures/`) ; `reproduce.ipynb` (the NQ
 reproduction) ; `demo.md` (the three demo queries + fallback recording) ;
-`slides.pdf` (the slides of the talk, also saved as `slides-pair22.pdf`) ;
+`slides.pdf` (the slides of the talk) ;
 `additional-documents/Protocols.md` (the protocol as submitted).
